@@ -1,0 +1,58 @@
+<p align="center"><img src="banner.png" alt="SmartPhoto" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/vicentenetwork-sys/SmartPhoto-releases/releases/latest"><img alt="Última versão" src="https://img.shields.io/github/v/release/vicentenetwork-sys/SmartPhoto-releases?label=vers%C3%A3o&color=185FA5"></a>
+  <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0c447c">
+  <img alt="Gratuito" src="https://img.shields.io/badge/uso-gratuito-3b6d11">
+  <img alt="Sem nuvem" src="https://img.shields.io/badge/fotos-no%20seu%20PC-5f5e5a">
+</p>
+
+# SmartPhoto
+
+Gestor de fotos que roda no seu PC: importa e **organiza as fotos em pastas automaticamente**, encontra fotos por data, lugar, câmera, tags e pessoas, e **reconhece rostos**, tudo sem nuvem e sem internet. Você usa pelo navegador do PC e do celular, na rede de casa.
+
+## Baixar
+
+1. Baixe o **SmartPhoto-x.y.z-win-x64-portable.zip** da [última versão](https://github.com/vicentenetwork-sys/SmartPhoto-releases/releases/latest).
+2. Descompacte a pasta inteira num lugar onde você possa gravar (por exemplo `C:\SmartPhoto`). Não use "Arquivos de Programas".
+3. Abra o **SmartPhoto.exe**. O app abre no navegador e fica no ícone ao lado do relógio.
+
+Na primeira vez, escolha a pasta onde a biblioteca vai ficar (de preferência num disco interno, fora do OneDrive).
+
+## O que ele faz
+
+| Função | Como funciona |
+|---|---|
+| Organização automática | Importa de cartões, celular ou pastas e copia em pastas por regra (padrão Ano / Mês / Tag). Prévia antes, cópia conferida, duplicadas puladas, retomada se o PC desligar. |
+| Reorganizar | Mude a regra e reorganize a biblioteca com prévia; dá para desfazer. |
+| Adotar pastas | Pastas que você já organiza entram na biblioteca onde estão, sem copiar nem mover. |
+| Busca | Por texto (nome, tag, álbum, cidade, câmera, mês, pessoa) e filtros por período, câmera, lugar e tipo. |
+| Lugares | Nome da cidade a partir do GPS da foto, sem internet. |
+| Pessoas | Reconhecimento facial no próprio PC: agrupa rostos, você dá o nome e confirma as sugestões. |
+| iPhone e vídeos | HEIC, HEVC, Live Photos e vídeos com miniatura (pelos codecs do Windows). |
+| Outros programas | Tags, álbuns, cidade e pessoas também num arquivo `.xmp` ao lado de cada foto. |
+| Celular | Acesso seguro (HTTPS) pela rede de casa com pareamento por QR code; instale como app e envie fotos do celular. |
+| Atualização | Avisa quando há versão nova e atualiza com um clique, conferindo a assinatura. |
+
+## Requisitos
+
+- Windows 10 ou 11, 64 bits.
+- Para fotos HEIC e vídeos HEVC do iPhone: **Extensões de Imagem HEIF** e **Extensões de Vídeo HEVC** (Microsoft Store). Sem elas as fotos são importadas, mas ficam sem miniatura até você instalar.
+
+## Conferir o download
+
+Cada versão traz o `SHA256SUMS.txt`. No PowerShell:
+
+```powershell
+Get-FileHash .\SmartPhoto-x.y.z-win-x64-portable.zip -Algorithm SHA256
+```
+
+O resultado deve ser igual à linha do arquivo no `SHA256SUMS.txt`. O Windows pode mostrar o aviso do SmartScreen na primeira vez ("Mais informações" › "Executar assim mesmo"), porque o programa não tem assinatura de código paga.
+
+## Privacidade
+
+As fotos, o banco da biblioteca e os rostos ficam só no seu PC. O SmartPhoto só acessa a internet para verificar se há versão nova (pode ser desligado nas Configurações).
+
+---
+
+© 2026 Reginaldo A. Vicente. Todos os direitos reservados. O SmartPhoto é gratuito para uso pessoal e comercial. Não é permitido modificar, descompilar, redistribuir versões alteradas ou usar o código-fonte sem autorização por escrito do autor. Créditos de terceiros (GeoNames, OpenCV Zoo, ONNX Runtime e outros) na tela Sobre e no arquivo `LICENCAS-TERCEIROS.txt` do pacote.
