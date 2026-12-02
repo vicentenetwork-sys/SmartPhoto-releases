@@ -23,9 +23,10 @@ Na primeira vez, escolha a pasta onde a biblioteca vai ficar (de preferência nu
 
 | Função | Como funciona |
 |---|---|
-| Organização automática | Importa de cartões, celular ou pastas e copia em pastas por regra (padrão Ano / Mês / Tag). Prévia antes, cópia conferida, duplicadas puladas, retomada se o PC desligar. |
+| Organização automática | Importa de cartões, celular ou pastas e copia em pastas por regra (padrão Ano / Mês / Dia / Álbum; as tags servem para a busca). Prévia antes, cópia conferida, duplicadas puladas, retomada se o PC desligar. |
 | Reorganizar | Mude a regra e reorganize a biblioteca com prévia; dá para desfazer. |
 | Adotar pastas | Pastas que você já organiza entram na biblioteca onde estão, sem copiar nem mover. |
+| Google Fotos | Importa o Google Takeout direto dos zips, com datas, locais, descrições, favoritas e álbuns dos `.json` do Google; a lixeira fica de fora. |
 | Busca | Por texto (nome, tag, álbum, cidade, câmera, mês, pessoa) e filtros por período, câmera, lugar e tipo. |
 | Lugares | Nome da cidade a partir do GPS da foto, sem internet. |
 | Pessoas | Reconhecimento facial no próprio PC: agrupa rostos, você dá o nome e confirma as sugestões. |
