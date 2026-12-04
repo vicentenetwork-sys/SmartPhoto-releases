@@ -36,6 +36,7 @@ Na primeira vez, escolha a pasta onde a biblioteca vai ficar (de preferência nu
 | Outros programas | Tags, álbuns, cidade e pessoas também num arquivo `.xmp` ao lado de cada foto. |
 | Celular | Acesso seguro (HTTPS) pela rede de casa com pareamento por QR code; instale como app e envie fotos do celular. |
 | Atualização | Avisa quando há versão nova e atualiza com um clique, conferindo a assinatura. |
+| Serviço do Windows | Opcional: fica ligado mesmo sem ninguém entrar no PC, para o celular acessar a qualquer hora. |
 
 ## Requisitos
 
