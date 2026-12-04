@@ -33,7 +33,7 @@ Passo a passo de todas as funções: **[Manual de uso](MANUAL.md)** (o mesmo tex
 | Lugares | Nome da cidade a partir do GPS da foto, sem internet. |
 | Editar informações | Corrija data e hora, descrição e local de uma foto ou de várias de uma vez (deslocar as datas mantém a ordem); a foto vai para a pasta do dia certo. |
 | Editor de foto | Brilho, contraste, realces, sombras, saturação, temperatura, nitidez, automático, corte, giro e endireitar. Salva uma cópia "(editada).jpg" e guarda a original; dá para voltar. |
-| Pessoas | Reconhecimento facial no próprio PC: agrupa rostos, você dá o nome e confirma as sugestões. |
+| Pessoas | Reconhecimento facial no próprio PC: agrupa rostos, você dá o nome e confirma as sugestões, ou deixa confirmar sozinho acima da semelhança que escolher (e confere depois). |
 | iPhone e vídeos | HEIC, HEVC, Live Photos e vídeos com miniatura (pelos codecs do Windows). |
 | Outros programas | Tags, álbuns, cidade e pessoas também num arquivo `.xmp` ao lado de cada foto. |
 | Celular | Acesso seguro (HTTPS) pela rede de casa com pareamento por QR code; instale como app e envie fotos do celular. |

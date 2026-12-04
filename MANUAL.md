@@ -149,7 +149,7 @@ No celular, os filtros ficam no botão **Filtros**.
 
 ### Como funciona o reconhecimento de rostos
 
-Depois da importação, o SmartPhoto procura rostos em cada foto, tudo no próprio PC, sem internet. Rostos parecidos são juntados em grupos na seção **Quem é?**. **Nada é atribuído sozinho**: o SmartPhoto só agrupa e sugere, e cada foto só entra numa pessoa com a sua confirmação.
+Depois da importação, o SmartPhoto procura rostos em cada foto, tudo no próprio PC, sem internet. Rostos parecidos são juntados em grupos na seção **Quem é?**. Normalmente **nada é atribuído sozinho**: o SmartPhoto só agrupa e sugere, e cada foto só entra numa pessoa com a sua confirmação. Se preferir, ligue a confirmação automática (veja Confirmar rostos automaticamente).
 
 Vídeos não passam pelo reconhecimento de rostos.
 
@@ -180,6 +180,36 @@ Depois que uma pessoa tem nome, o SmartPhoto procura outras fotos parecidas. Um 
 4. **Confirmar todas (N)** aceita todas de uma vez.
 
 O que você marcar como "Não é" não volta a ser sugerido.
+
+### Confirmar rostos automaticamente
+
+Com muitas fotos, confirmar sugestão por sugestão cansa. A confirmação automática põe sozinho na pessoa o rosto que se parece com ela acima de uma porcentagem que você escolhe.
+
+1. Vá em **Configurações** › **Pessoas** e ligue **Confirmar rostos automaticamente**.
+2. Ajuste a **Semelhança mínima** (de 45% a 95%; o padrão é 65%). Ao soltar o controle, a prévia mostra quantos rostos entrariam sozinhos e em quantas pessoas.
+3. Clique em **Salvar e aplicar**.
+
+![Configurações › Pessoas](img/auto-rostos.png)
+
+Daí em diante, cada foto nova analisada também passa pela regra. Para evitar erros:
+
+- Só recebem rostos sozinhas as pessoas com pelo menos 3 rostos confirmados por você. A comparação é feita só com esses rostos, e não com os que entraram sozinhos, para um erro não puxar outros.
+- Um rosto parecido com duas pessoas continua como sugestão.
+- A mesma pessoa não entra duas vezes na mesma foto.
+- Rostos marcados como "Não é" nunca entram.
+
+> Quanto mais baixa a porcentagem, mais rostos entram sozinhos e mais erros aparecem. Comece em 65% e confira algumas pessoas antes de baixar.
+
+### Conferir os rostos que entraram sozinhos
+
+Os rostos que entraram sozinhos ficam marcados até você conferir. O cartão da pessoa mostra "N automáticas para conferir".
+
+1. Abra a pessoa em **Pessoas**.
+2. No quadro **Confirmadas automaticamente**, os rostos aparecem com contorno tracejado e a semelhança embaixo, dos menos parecidos para os mais.
+3. Use **✓** para manter o rosto (ele deixa de ser automático) e **✗** para tirar da pessoa (ele não entra nela de novo).
+4. **Está tudo certo (N)** mantém todos; **Tirar todas** tira todos os que você ainda não conferiu.
+
+Se você subir a porcentagem, os rostos automáticos ainda não conferidos que ficaram abaixo do valor novo voltam a ser sugestão. Desligar a confirmação automática não tira os rostos que já entraram.
 
 ### Trocar a foto da pessoa
 
