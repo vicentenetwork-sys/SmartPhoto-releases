@@ -1,0 +1,485 @@
+# Manual do SmartPhoto
+
+O SmartPhoto organiza as suas fotos e vídeos no seu próprio PC: importa de cartões, celulares e pastas, separa tudo em pastas por data, encontra fotos por lugar, câmera, tags e pessoas, e reconhece rostos. Nada vai para a nuvem e não precisa de internet. Você usa pelo navegador do PC e, na rede de casa, também pelo celular.
+
+Este manual vale para a versão 1.4.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
+
+## Primeiros passos
+
+### O que você precisa
+
+- Um PC com Windows 10 ou 11.
+- Um disco interno com espaço para as fotos. Evite o OneDrive e pastas de rede para a biblioteca: o banco de dados do SmartPhoto não gosta de ser sincronizado.
+- Para fotos HEIC (iPhone) e vídeos HEVC: as extensões gratuitas **Extensões de Imagem HEIF** e **Extensões de Vídeo HEVC** da Microsoft Store. Sem elas as fotos são importadas, mas as miniaturas só aparecem depois de instalar.
+
+### Abrir o SmartPhoto
+
+1. Descompacte a pasta do SmartPhoto num lugar onde você possa gravar, por exemplo `C:\SmartPhoto`. Não use "Arquivos de Programas".
+2. Abra o **SmartPhoto.exe**.
+3. O SmartPhoto abre no navegador e fica com um ícone ao lado do relógio do Windows (bandeja).
+
+Para abrir de novo depois, dê dois cliques no ícone da bandeja ou abra o **SmartPhoto.exe** outra vez. Para fechar, clique com o botão direito no ícone e escolha **Encerrar**.
+
+### Escolher a pasta da biblioteca
+
+Na primeira vez, aparece a tela **Bem-vindo ao SmartPhoto**.
+
+1. À esquerda, clique na unidade (por exemplo, o disco `D:`).
+2. À direita, entre na pasta onde a biblioteca vai ficar. Para criar uma pasta nova, use **Nova pasta**.
+3. Confira a linha **Pasta escolhida** embaixo e clique em **Criar biblioteca**.
+
+![Tela de boas-vindas com o seletor de pastas](img/primeira-execucao.png)
+
+As fotos que você importar serão copiadas para essa pasta e organizadas em subpastas por ano, mês, dia e álbum. O SmartPhoto guarda o banco de dados, as miniaturas e os rostos numa subpasta oculta chamada `.smartphoto`.
+
+> Dica: se você já organiza fotos numa pasta e não quer que nada seja copiado nem movido, crie a biblioteca numa pasta vazia e depois use **Adotar pasta** (veja Importar fotos › Adotar uma pasta que você já organiza).
+
+### Conhecer a tela
+
+- **Menu da esquerda:** Biblioteca, Pessoas, Tags, Álbuns, Locais, Pastas, Duplicadas e Lixeira; depois Enviar fotos, Configurações, Ajuda e Sobre. Em telas estreitas, o menu abre pelo botão de três tracinhos no topo.
+- **Caixa de busca** no topo: digite e tecle Enter (por exemplo, "praia 2025").
+- **Importar**, no canto de cima à direita, para trazer fotos de uma pasta, cartão ou celular ligado pelo cabo.
+- **Tarefas em segundo plano:** depois de importar, o SmartPhoto gera miniaturas, encontra cidades e analisa rostos. Enquanto isso, aparece no topo um aviso como "Gerando miniaturas · 120". Veja Importar fotos › Acompanhar as tarefas em segundo plano.
+- Uma bolinha vermelha em **Configurações** avisa que há versão nova.
+
+## Importar fotos
+
+### Importar de um cartão, celular pelo cabo ou pasta
+
+1. Clique em **Importar**, no topo.
+2. Em **De onde vêm as fotos**, escolha a pasta. Um cartão de memória ou um celular ligado pelo cabo aparece como uma unidade na lista da esquerda; no celular, procure a pasta `DCIM`.
+3. Se quiser, preencha **Tags para este lote** (marcam as fotos para a busca, por exemplo "Praia") e **Álbum (opcional)** (escolha um álbum ou digite um nome novo).
+4. Clique em **Analisar**.
+5. Confira a **prévia**: quantos arquivos são novos, quantos são duplicados (serão pulados) e a árvore **Para onde vão**, com as pastas que serão criadas.
+6. Clique em **Importar N arquivos**. Ou em **Descartar**, se mudou de ideia.
+
+![Prévia da importação com os totais e as pastas de destino](img/importar-previa.png)
+
+Durante a cópia, cada arquivo é conferido antes de entrar na biblioteca. Você pode clicar em **Parar** e depois em **Continuar**, mesmo que o PC tenha desligado no meio. No fim aparece **Importação concluída**, com os botões **Importar mais** e **Ver na biblioteca**.
+
+> Os originais nunca são alterados: o SmartPhoto só copia. Fotos que já estão na biblioteca são reconhecidas pelo conteúdo e puladas, mesmo com outro nome.
+
+### Importar do Google Takeout
+
+O Google Takeout é a cópia das suas fotos que o Google Fotos deixa baixar em arquivos `.zip`.
+
+1. No Google Takeout, exporte o **Google Fotos** e baixe todos os zips para uma pasta do PC. Não precisa extrair.
+2. No SmartPhoto, clique em **Importar** e escolha essa pasta.
+3. Aparece o aviso **Google Takeout detectado**, com o número de zips e o espaço livre necessário durante a análise.
+4. Clique em **Analisar**. O quadro **Dados do Google Takeout** mostra o que vem do Google: datas, locais, descrições, favoritas (vão para o álbum "Favoritas"), álbuns a criar e nomes de pessoas.
+5. Clique em **Importar N arquivos**.
+
+Os dados do Google só preenchem o que a foto não tem. Os nomes de pessoas do Google viram sugestões em **Pessoas**; nada é atribuído sem a sua confirmação. Fotos que estavam na lixeira do Google ficam de fora.
+
+> Dica: se um zip ainda estava baixando, ele é pulado. Quando terminar de baixar, importe a pasta de novo: só entra o que faltou.
+
+### Adotar uma pasta que você já organiza
+
+Adotar traz para o SmartPhoto as fotos de uma pasta sem copiar nem mover nada. Serve para pastas organizadas do seu jeito, inclusive num HD externo.
+
+1. Em **Configurações › Pastas da biblioteca**, clique em **Adotar pasta…** (com a biblioteca vazia, o botão também aparece na tela Biblioteca).
+2. Escolha a pasta e clique em **Adotar esta pasta**.
+3. Acompanhe o progresso na faixa do topo.
+
+As fotos adotadas aparecem na biblioteca, na busca, em Pessoas e nos álbuns. Tags e outras informações vão para arquivos `.xmp` ao lado de cada foto. Se o HD externo estiver desligado, as fotos só não abrem até você ligá-lo de novo.
+
+### Acompanhar as tarefas em segundo plano
+
+Depois de importar, o SmartPhoto trabalha sozinho nesta ordem: miniaturas, prévias (HEIC), cidades, rostos e, por último, os arquivos `.xmp`. O aviso no topo mostra a etapa que está rodando e quantas fotos faltam nela, por exemplo "Analisando rostos · 12.350".
+
+- Passe o mouse (ou toque) no aviso para ver todas as etapas e o **Total na fila**.
+- **Pausar** e **Retomar** ficam nesse cartão (só no PC).
+- Se aparecer "N com erro", clique em **Tentar de novo**. O caso mais comum é uma foto HEIC sem a extensão do Windows.
+
+A análise de rostos é a etapa mais demorada: numa biblioteca grande pode levar horas. Você pode usar o SmartPhoto normalmente enquanto isso.
+
+## Biblioteca e busca
+
+### Ver as fotos
+
+A tela **Biblioteca** mostra todas as fotos e vídeos em ordem de data, agrupados por mês ("Novembro de 2025 · 120"). Fotos sem data ficam em **Sem data**, no fim. Vídeos têm o selo ▶ com a duração, e Live Photos do iPhone têm o selo **LIVE**.
+
+![Biblioteca com as fotos agrupadas por mês](img/biblioteca.png)
+
+### Abrir uma foto
+
+Clique numa foto para abri-la em tela cheia. À direita fica o painel de informações: data, câmera, lugar, tamanho, pessoas, tags e álbuns.
+
+![Foto aberta com o painel de informações](img/visualizador.png)
+
+- **←** e **→** (ou deslizar para os lados no celular) passam para a anterior e a próxima.
+- **Esc** fecha.
+- **Rostos** mostra os rostos encontrados; clique num rosto para dizer quem é.
+- **Live** toca o vídeo curto de uma Live Photo.
+- **Abrir original** abre o arquivo original numa aba nova (em HEIC, **Baixar original**).
+- No painel, dá para adicionar tags e álbuns direto, copiar o caminho do arquivo e usar **Editar** e **Editar informações**.
+
+### Selecionar várias fotos
+
+1. Passe o mouse numa foto e clique no círculo do canto de cima, à esquerda. No celular, o círculo fica sempre visível.
+2. Com uma foto selecionada, clicar em outras fotos também seleciona. **Shift + clique** seleciona tudo entre a última foto marcada e a clicada.
+3. A barra embaixo mostra quantas fotos estão selecionadas e as ações: **Adicionar tags**, **Remover tags**, **Adicionar ao álbum**, **Editar informações**, **Trazer para a biblioteca** (só para fotos de pastas adotadas) e **Mover para a lixeira**.
+4. O X da barra (ou **Esc**) limpa a seleção.
+
+![Fotos selecionadas com a barra de ações embaixo](img/selecao.png)
+
+### Buscar fotos
+
+Digite na caixa do topo e tecle Enter. A busca procura em nomes de cidades, tags, álbuns, pessoas, câmeras, descrições e datas ("2025", "praia 2025", "Ana").
+
+Na tela **Busca**, os filtros refinam o resultado:
+
+- **Tag**, **Álbum**, **Lugar**, **Câmera** e **Pessoa**.
+- **De** e **Até**, para um período.
+- **Tipo**: Tudo, Fotos ou Vídeos.
+- **Sem local**, **Sem pessoas** e **Data estimada** (fotos cuja data veio do nome ou da data do arquivo, e não da câmera).
+- **Limpar filtros** tira os filtros e mantém o texto buscado.
+
+![Busca com filtros](img/busca.png)
+
+No celular, os filtros ficam no botão **Filtros**.
+
+### Atalhos de teclado
+
+- Grade de fotos: **Enter** abre, **Espaço** seleciona, **Shift+Espaço** seleciona o intervalo, **Esc** limpa a seleção.
+- Foto aberta: **←** e **→** passam as fotos, **Esc** fecha.
+- Editor: **Ctrl+Z** desfaz, **Ctrl+Y** refaz, **Esc** cancela.
+
+## Pessoas
+
+### Como funciona o reconhecimento de rostos
+
+Depois da importação, o SmartPhoto procura rostos em cada foto, tudo no próprio PC, sem internet. Rostos parecidos são juntados em grupos na seção **Quem é?**. **Nada é atribuído sozinho**: o SmartPhoto só agrupa e sugere, e cada foto só entra numa pessoa com a sua confirmação.
+
+Vídeos não passam pelo reconhecimento de rostos.
+
+### Dar nome a um grupo ("Quem é?")
+
+1. Em **Pessoas**, desça até **Quem é?** e clique num grupo.
+2. Confira os rostos. Se algum não for da mesma pessoa, clique no **✗** dele ("Não é dessa pessoa"). Ele sai do grupo e não é sugerido de novo.
+3. Digite o nome no campo **Nome**, ou escolha uma pessoa que já existe (aí os rostos vão para ela).
+4. Clique em **Nomear**.
+
+Para um grupo de desconhecidos (multidão, cartazes), use **Não conheço (ignorar)**. Se as fotos vieram do Google Takeout, o grupo pode mostrar "Google Fotos: Nome?" com o nome marcado lá; você ainda confirma em **Nomear**.
+
+### Dar nome a um rosto numa foto
+
+1. Abra a foto e clique em **Rostos** (canto de cima à direita).
+2. Clique no rosto marcado com "Quem é?".
+3. Digite o nome e clique em **Salvar** (ou **Criar e salvar**, para uma pessoa nova).
+
+No mesmo balão: **Não é Fulano** tira o rosto da pessoa, e **Ignorar rosto** serve para desconhecidos ou rostos de fundo.
+
+### Confirmar sugestões
+
+Depois que uma pessoa tem nome, o SmartPhoto procura outras fotos parecidas. Um número laranja no cartão da pessoa mostra quantas sugestões estão esperando.
+
+1. Abra a pessoa em **Pessoas**.
+2. No quadro **Estas N fotos parecem ser Fulano**, confira os rostos.
+3. Use **✓** para confirmar um rosto e **✗** ("Não é") para descartar. Ou selecione vários e use **Confirmar N selecionadas** ou **Não é (N)**.
+4. **Confirmar todas (N)** aceita todas de uma vez.
+
+O que você marcar como "Não é" não volta a ser sugerido.
+
+### Trocar a foto da pessoa
+
+1. Em **Pessoas**, clique no cartão da pessoa.
+2. Na faixa **Rostos**, clique no rosto que você quer.
+3. Escolha **Usar como foto da pessoa**.
+
+O rosto precisa já estar com o nome da pessoa. Se não estiver, dê o nome a ele primeiro (veja Dar nome a um rosto numa foto).
+
+### Renomear, juntar, ocultar e apagar pessoas
+
+Na página da pessoa:
+
+- **Renomear**: clique no lápis ao lado do nome, edite e tecle Enter.
+- **Juntar com…**: quando a mesma pessoa aparece duas vezes (por exemplo "Ana" e "Ana Paula"). Os rostos da outra passam para esta e a outra deixa de existir.
+- **Ocultar**: tira a pessoa da lista principal (ela fica em **Ocultas**). **Mostrar** traz de volta.
+- **Apagar pessoa**: os rostos voltam a ficar sem nome. As fotos continuam na biblioteca.
+
+## Tags, álbuns e locais
+
+### Tags
+
+Tags são palavras que marcam fotos para a busca, como "Praia" ou "Aniversário". Elas não mudam a pasta das fotos.
+
+- Ao importar: preencha **Tags para este lote**.
+- Depois: selecione as fotos e use **Adicionar tags** ou **Remover tags**, ou digite no campo **Adicionar tag** do painel da foto.
+- Na tela **Tags**, clique numa tag para ver as fotos. No menu **…** de cada tag há **Renomear** (se o nome já existir, as duas viram uma só) e **Apagar tag**.
+
+### Álbuns
+
+Álbuns juntam fotos de qualquer data e pasta, como "Férias 2025".
+
+- **Novo álbum**: na tela **Álbuns**.
+- **Pôr fotos num álbum**: selecione as fotos e use **Adicionar ao álbum** (dá para digitar o nome de um álbum novo), ou use o campo **Adicionar a um álbum** no painel da foto.
+- **Tirar fotos de um álbum**: abra o álbum, selecione e use **Tirar do álbum**.
+- No menu **…** de cada álbum há **Renomear** e **Apagar álbum** (as fotos continuam na biblioteca).
+
+![Tela Álbuns](img/albuns.png)
+
+Pela regra de pastas padrão, o primeiro álbum da foto vira uma subpasta. Pôr a foto num álbum depois da importação não move o arquivo; para isso, use **Reorganizar biblioteca** (veja Pastas e organização).
+
+### Locais (cidades)
+
+Fotos com GPS ganham o nome da cidade, sem internet. A tela **Locais** mostra uma cidade por cartão; clique para ver as fotos dela. A busca da cidade roda em segundo plano depois da importação.
+
+Para uma foto sem GPS, use **Editar informações** e escolha a cidade (veja Editar › Corrigir data, local e descrição).
+
+## Pastas e organização
+
+### Como as fotos são organizadas em pastas
+
+As fotos importadas são copiadas para a pasta da biblioteca seguindo a **regra de pastas**. A regra padrão é **Ano / Mês / Dia / Álbum**, por exemplo:
+
+`2025/11 - Novembro/14/Férias/IMG_0001.HEIC`
+
+Sem álbum, a pasta do álbum não é criada. As tags não criam pastas.
+
+### Mudar a regra de pastas
+
+1. Em **Configurações › Biblioteca**, escolha **Ano / Mês / Dia / Álbum (padrão)**, **Ano / Mês / Dia** ou **Personalizada**.
+2. Na personalizada, monte a regra com os botões **{ano}**, **{mes}**, **{dia}**, **{album}** e **{camera}**, separando as pastas com "/". Texto fixo também vale, por exemplo `Fotos/{ano}`.
+3. Confira o **Exemplo** e clique em **Salvar regra**.
+
+![Regra de pastas em Configurações](img/regra.png)
+
+A regra nova vale para as próximas importações. Para mover as fotos que já estão na biblioteca, use **Reorganizar biblioteca**.
+
+### Reorganizar a biblioteca
+
+1. Em **Configurações › Biblioteca**, clique em **Reorganizar biblioteca…**.
+2. Confira a prévia: quantos arquivos mudam de pasta, exemplos de "de → para" e a árvore de destino.
+3. Clique em **Reorganizar N arquivos**.
+
+Antes de mover, o SmartPhoto faz uma cópia de segurança do banco de dados. Os arquivos `.xmp` vão junto com as fotos e nada é apagado. Dá para parar e continuar depois, e **Desfazer última reorganização** devolve cada arquivo à pasta anterior. Pastas adotadas não são reorganizadas.
+
+### Ver por pastas
+
+A tela **Pastas** mostra a árvore de pastas da biblioteca com a quantidade de arquivos de cada uma. Clique no nome de uma pasta para ver as fotos dela; as setas abrem e fecham as subpastas.
+
+![Tela Pastas](img/pastas.png)
+
+### Pastas adotadas e verificar a biblioteca
+
+Em **Configurações › Pastas da biblioteca** ficam a pasta raiz e as pastas adotadas.
+
+- **Verificar biblioteca** procura arquivos movidos ou renomeados por fora do SmartPhoto, arquivos novos e os que sumiram. Use depois de mexer nas pastas pelo Windows Explorer.
+- **Deixar de acompanhar** tira uma pasta adotada da biblioteca. Os arquivos no disco não são tocados.
+- Uma pasta com o selo **Desconectada** está fora do ar (HD externo desligado, por exemplo). As fotos voltam quando ela voltar.
+
+### Trazer fotos adotadas para a biblioteca
+
+Para copiar fotos de uma pasta adotada para dentro da pasta da biblioteca, organizadas pela regra:
+
+1. Selecione as fotos.
+2. Clique em **Trazer para a biblioteca** e confirme em **Trazer**.
+
+O original continua onde está.
+
+## Editar
+
+### Editar uma foto
+
+1. Abra a foto e clique em **Editar**, no painel.
+2. Na aba **Ajustes**, use **Automático** ou mexa em **Brilho**, **Contraste**, **Realces**, **Sombras**, **Saturação**, **Temperatura** e **Nitidez**. Clique duas vezes num controle para zerá-lo.
+3. Na aba **Cortar e girar**, escolha a **Proporção** (Livre, Original, 1:1, 4:3, 3:2, 16:9), arraste os cantos para cortar, use **Endireitar**, **Girar à esquerda**, **Girar à direita** e **Espelhar**.
+4. Segure **Segure: antes/depois** para comparar com a original.
+5. Clique em **Salvar cópia**.
+
+![Editor de fotos](img/editor.png)
+
+A edição cria `<nome> (editada).jpg` ao lado da original. Na biblioteca aparece só a editada; a original fica guardada. Para mexer de novo, abra a foto e clique em **Editar**: os ajustes anteriores continuam lá e podem ser mudados, sempre a partir da original.
+
+### Voltar à original
+
+Numa foto editada, o painel mostra o quadro **Foto editada em …**:
+
+- **Ver a original** mostra como a foto era.
+- **Voltar à original** apaga a cópia editada e a foto volta a ser a original.
+
+### Corrigir data, local e descrição
+
+1. Abra a foto e clique em **Editar informações** (ou selecione a foto e use o botão da barra).
+2. Mude **Data e hora**, **Descrição** ou **Local**. No local, digite o nome da cidade e escolha na lista, ou cole as coordenadas (por exemplo `-23.43, -45.07`).
+3. Clique em **Salvar**.
+
+![Editar informações de uma foto](img/informacoes.png)
+
+O arquivo original não é alterado: as informações vão para o banco do SmartPhoto e para o arquivo `.xmp` ao lado da foto. Com a data nova, a foto muda de pasta conforme a regra. O painel mostra **Data original** com o botão **Voltar à data original**.
+
+### Corrigir a data de várias fotos
+
+Útil quando a câmera estava com o relógio errado.
+
+1. Selecione as fotos e clique em **Editar informações**.
+2. Em **Data**, escolha:
+   - **Deslocar**: some ou subtraia dias, horas e minutos. A ordem entre as fotos é mantida, e a prévia mostra a primeira foto antes e depois.
+   - **Mesma data**: todas recebem a data escolhida, com 1 segundo a mais em cada uma para manter a ordem.
+3. Se quiser, preencha também **Descrição** e **Local** (vazio não muda nada).
+4. Clique em **Aplicar em N**.
+
+## Duplicadas e lixeira
+
+### Duplicadas
+
+A importação já pula fotos repetidas. A tela **Duplicadas** mostra cópias que entraram por outros caminhos, por exemplo fotos idênticas em duas pastas adotadas. Clique numa cópia para abri-la e, se quiser, **Mover para a lixeira**.
+
+### Mover para a lixeira e restaurar
+
+- Selecione as fotos e use **Mover para a lixeira**, ou use o botão no rodapé do painel da foto.
+- Na tela **Lixeira**, selecione e use **Restaurar** para trazer de volta.
+
+A lixeira é do próprio SmartPhoto: os arquivos ficam numa pasta interna da biblioteca até você esvaziar.
+
+### Esvaziar a lixeira
+
+Na tela **Lixeira**, clique em **Esvaziar lixeira** e confirme em **Apagar de vez**.
+
+> **Atenção:** esvaziar a lixeira apaga os arquivos de vez, sem volta. Só funciona no PC.
+
+## Celular
+
+### Ligar o acesso pelo celular
+
+O celular acessa o SmartPhoto pela rede Wi-Fi de casa, com conexão segura (HTTPS). Só aparelhos que você parear conseguem entrar.
+
+1. No PC, vá em **Configurações › Acesso pelo celular** e ligue a chave **Acesso pelo celular**.
+2. Clique em **Conectar um celular** (ou use **Conectar celular** no menu do ícone da bandeja).
+
+Se o Windows perguntar sobre o Firewall, permita o acesso em **redes privadas**.
+
+> Dica: reserve um IP fixo para o PC no roteador (reserva de DHCP). Assim o endereço não muda e o app no celular continua funcionando.
+
+### Conectar um celular (QR code)
+
+Na tela **Acesso pelo celular**, siga os passos na ordem:
+
+1. **Use o mesmo Wi-Fi**: o celular precisa estar na mesma rede que o PC.
+2. **Instale o certificado (só na primeira vez)**: leia o primeiro QR code com o celular para baixar o certificado e siga as instruções das abas **Android** ou **iPhone**. Sem ele, o endereço abre com um aviso de segurança e o app não pode ser instalado na tela inicial.
+3. **Leia o QR code com a câmera do celular**: o celular abre o SmartPhoto já autorizado. O código vale por alguns minutos e só para um aparelho; **Gerar outro** cria um novo.
+4. **Instale o app na tela inicial**: no Android (Chrome), menu ⋮ › **Instalar app**; no iPhone (Safari), botão Compartilhar › **Adicionar à Tela de Início**.
+
+Depois disso, o celular aparece em **Aparelhos pareados** e não precisa ler o código de novo.
+
+### Enviar fotos pelo celular
+
+1. No celular, toque em **Enviar** (no topo) ou em **Enviar fotos** (no menu).
+2. Toque em **Escolher fotos e vídeos** e escolha os arquivos.
+3. Se quiser, preencha **Tags (opcional)** e **Álbum (opcional)**.
+4. Toque em **Enviar N arquivos** e mantenha a tela aberta.
+5. Quando o envio termina, a importação começa sozinha no PC. Depois aparece **Fotos na biblioteca**.
+
+Se o Wi-Fi cair, o envio continua de onde parou. Fotos que já estão na biblioteca são puladas.
+
+> Dica: no iPhone, as fotos HEIC podem chegar convertidas em JPEG. Para manter os originais, toque em **Opções** na tela de escolha das fotos e marque **Atual** em vez de **Mais compatível**.
+
+### Conectar outro computador
+
+Outro computador da casa não lê QR code. Na tela **Acesso pelo celular**, clique em **Copiar link** ao lado do QR code e abra esse link no navegador do outro computador (aceite o aviso de segurança).
+
+### Remover um aparelho
+
+Em **Configurações › Acesso pelo celular › Aparelhos pareados**, clique em **Remover** ao lado do aparelho. Ele perde o acesso na hora; para usar de novo, é só ler um QR code novo.
+
+O que só dá para fazer no PC: importar de uma pasta, mudar configurações, esvaziar a lixeira, pausar tarefas e atualizar o SmartPhoto.
+
+## Configurações e atualizações
+
+### Abrir com o Windows
+
+Em **Configurações › Geral**:
+
+- **Iniciar com o Windows**: o SmartPhoto abre quando você entra no Windows, só com o ícone na bandeja, sem abrir o navegador.
+- **Abrir o navegador ao iniciar**: abre o navegador quando você abre o **SmartPhoto.exe**.
+
+### Rodar como serviço do Windows
+
+Com esta opção, o SmartPhoto fica ligado mesmo sem ninguém entrar no PC (por exemplo, depois de faltar luz), e o celular acessa a qualquer hora.
+
+1. Em **Configurações › Geral**, ligue **Rodar como serviço do Windows**.
+2. Confirme a permissão de administrador que o Windows pede.
+3. A página recarrega sozinha, e a chave mostra **rodando**.
+
+Com o serviço ligado, o ícone da bandeja tem **Parar o serviço** (para até o PC reiniciar ou até você abrir o SmartPhoto de novo) e **Fechar o ícone** (o serviço continua). Ao ligar o serviço, a porta do celular é liberada no Firewall só para redes privadas. Para voltar ao normal, desligue a mesma chave.
+
+> **Atenção:** se for mudar a pasta do SmartPhoto de lugar, desligue o serviço antes.
+
+![Seção Geral das Configurações](img/geral.png)
+
+### Atualizar o SmartPhoto
+
+O SmartPhoto verifica sozinho, uma vez por dia, se há versão nova. Quando há, aparece uma bolinha vermelha em **Configurações**.
+
+1. Em **Configurações › Atualizações**, leia as novidades da versão.
+2. Clique em **Atualizar agora**.
+3. A tela **Atualizando…** fica aberta enquanto o SmartPhoto reinicia, e a página recarrega sozinha.
+
+A assinatura da versão nova é conferida antes de instalar. Se a versão nova não abrir, o SmartPhoto volta sozinho para a anterior. **Verificar agora** procura versão nova na hora.
+
+### Atualizar sem internet
+
+1. Num computador com internet, baixe da página de versões do SmartPhoto o arquivo `.zip` da versão, o `latest.json` e o `latest.json.minisig`.
+2. Coloque os três numa pasta do PC do SmartPhoto.
+3. Em **Configurações › Atualizações**, clique em **Atualizar a partir de arquivo…**, escolha a pasta e clique em **Atualizar com esta pasta**.
+
+### Trocar de biblioteca
+
+Em **Configurações › Biblioteca**, **Trocar biblioteca** faz o SmartPhoto usar a biblioteca de outra pasta (ou criar uma nova lá). Nenhum arquivo é movido, e a biblioteca atual continua onde está.
+
+### Tema
+
+Em **Configurações › Geral › Tema**: **Sistema** (segue o Windows), **Claro** ou **Escuro**.
+
+## Problemas comuns
+
+### Fotos HEIC ou vídeos não aparecem
+
+Se aparecer o aviso **Falta uma extensão do Windows**:
+
+1. Instale da Microsoft Store as **Extensões de Imagem HEIF** e, para vídeos HEVC, as **Extensões de Vídeo HEVC**.
+2. Volte ao SmartPhoto e clique em **Tentar de novo** no aviso.
+
+As fotos já estavam importadas; as miniaturas e prévias aparecem depois disso.
+
+### O celular mostra "endereço que não é deste PC"
+
+O endereço salvo no celular não é mais o do PC (o roteador deu outro IP, por exemplo). A página mostra os endereços certos: abra um deles. Para não acontecer de novo, reserve um IP fixo para o PC no roteador.
+
+Se o celular mostrar "Este aparelho ainda não está pareado", conecte-o de novo pelo QR code (veja Celular › Conectar um celular).
+
+### A tela ficou em "Atualizando…"
+
+Espere alguns minutos. Se nada mudar, clique com o botão direito no ícone da bandeja, escolha **Encerrar** e abra o **SmartPhoto.exe** de novo: ele já abre na versão nova (ou na anterior, se a nova não funcionou).
+
+### A biblioteca não abriu
+
+Aparece quando o disco da biblioteca não está conectado ou outro SmartPhoto está usando a mesma pasta. Confira o disco e clique em **Tentar de novo**, ou use **Escolher outra pasta**.
+
+### Uma tarefa ficou com erro
+
+No aviso das tarefas, no topo, passe o mouse e clique em **Tentar de novo**. Se o erro continuar, os detalhes ficam nos arquivos da pasta `dados\logs`, dentro da pasta do SmartPhoto.
+
+## Onde ficam os arquivos e backup
+
+### Onde fica cada coisa
+
+- **Suas fotos**: na pasta da biblioteca que você escolheu, organizadas pela regra de pastas. Fotos de pastas adotadas ficam onde sempre estiveram.
+- **Banco, miniaturas e rostos**: na subpasta oculta `.smartphoto`, dentro da pasta da biblioteca. A lixeira do SmartPhoto também fica lá.
+- **Tags, álbuns, pessoas e correções**: também em arquivos `.xmp` ao lado de cada foto, para outros programas lerem.
+- **Configurações do app**: na pasta `dados`, dentro da pasta do SmartPhoto (junto com os registros de erro, em `dados\logs`).
+- **Originais de fotos editadas**: continuam na mesma pasta, ao lado da cópia `(editada).jpg`. No SmartPhoto aparece só a editada; no Windows Explorer você vê as duas.
+
+### Como fazer backup
+
+1. Encerre o SmartPhoto (botão direito no ícone da bandeja › **Encerrar**, ou **Parar o serviço** se ele estiver rodando como serviço).
+2. Copie a pasta da biblioteca inteira, **incluindo a subpasta oculta `.smartphoto`**, para um HD externo.
+3. Copie também a pasta `dados` do SmartPhoto, se quiser guardar as configurações e os aparelhos pareados.
+
+O SmartPhoto também faz sozinho uma cópia do banco de dados antes de reorganizar a biblioteca, dentro de `.smartphoto\backups`.
+
+### Mudar o SmartPhoto de lugar
+
+- **A pasta do programa** (onde está o SmartPhoto.exe): encerre o SmartPhoto, mova a pasta inteira e abra o **SmartPhoto.exe** no lugar novo. Se ele roda como serviço, desligue o serviço antes e ligue de novo depois. Se usa **Iniciar com o Windows**, desligue e ligue a opção no lugar novo.
+- **A pasta da biblioteca**: encerre o SmartPhoto, mova a pasta inteira (com a `.smartphoto`) e, ao abrir, use **Escolher outra pasta** ou **Trocar biblioteca** apontando para o lugar novo.

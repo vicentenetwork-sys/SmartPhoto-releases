@@ -19,6 +19,8 @@ Gestor de fotos que roda no seu PC: importa e **organiza as fotos em pastas auto
 
 Na primeira vez, escolha a pasta onde a biblioteca vai ficar (de preferência num disco interno, fora do OneDrive).
 
+Passo a passo de todas as funções: **[Manual de uso](MANUAL.md)** (o mesmo texto fica em **Ajuda**, dentro do app).
+
 ## O que ele faz
 
 | Função | Como funciona |
@@ -37,6 +39,7 @@ Na primeira vez, escolha a pasta onde a biblioteca vai ficar (de preferência nu
 | Celular | Acesso seguro (HTTPS) pela rede de casa com pareamento por QR code; instale como app e envie fotos do celular. |
 | Atualização | Avisa quando há versão nova e atualiza com um clique, conferindo a assinatura. |
 | Serviço do Windows | Opcional: fica ligado mesmo sem ninguém entrar no PC, para o celular acessar a qualquer hora. |
+| Ajuda | Manual de uso dentro do app, com busca e imagens, e um botão "?" em cada tela. |
 
 ## Requisitos
 
