@@ -1,8 +1,8 @@
 # Manual do SmartPhoto
 
-O SmartPhoto organiza as suas fotos e vídeos no seu próprio PC: importa de cartões, celulares e pastas, separa tudo em pastas por data, encontra fotos por lugar, câmera, tags e pessoas, e reconhece rostos. Nada vai para a nuvem e não precisa de internet. Você usa pelo navegador do PC e, na rede de casa, também pelo celular.
+O SmartPhoto organiza as suas fotos e vídeos no seu próprio PC: importa de cartões, celulares e pastas, separa tudo em pastas por data, encontra fotos por lugar, câmera, tags e pessoas, reconhece rostos e encontra cães, gatos e outros animais. Nada vai para a nuvem e não precisa de internet. Você usa pelo navegador do PC e, na rede de casa, também pelo celular.
 
-Este manual vale para a versão 1.4.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
+Este manual vale para a versão 1.6.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
 
 ## Primeiros passos
 
@@ -36,10 +36,10 @@ As fotos que você importar serão copiadas para essa pasta e organizadas em sub
 
 ### Conhecer a tela
 
-- **Menu da esquerda:** Biblioteca, Pessoas, Tags, Álbuns, Locais, Pastas, Duplicadas e Lixeira; depois Enviar fotos, Configurações, Ajuda e Sobre. Em telas estreitas, o menu abre pelo botão de três tracinhos no topo.
+- **Menu da esquerda:** Biblioteca, Pessoas, Animais, Tags, Álbuns, Locais, Pastas, Duplicadas e Lixeira; depois Enviar fotos, Configurações, Ajuda e Sobre. Em telas estreitas, o menu abre pelo botão de três tracinhos no topo.
 - **Caixa de busca** no topo: digite e tecle Enter (por exemplo, "praia 2025").
 - **Importar**, no canto de cima à direita, para trazer fotos de uma pasta, cartão ou celular ligado pelo cabo.
-- **Tarefas em segundo plano:** depois de importar, o SmartPhoto gera miniaturas, encontra cidades e analisa rostos. Enquanto isso, aparece no topo um aviso como "Gerando miniaturas · 120". Veja Importar fotos › Acompanhar as tarefas em segundo plano.
+- **Tarefas em segundo plano:** depois de importar, o SmartPhoto gera miniaturas, encontra cidades, analisa rostos e procura animais. Enquanto isso, aparece no topo um aviso como "Gerando miniaturas · 120". Veja Importar fotos › Acompanhar as tarefas em segundo plano.
 - Uma bolinha vermelha em **Configurações** avisa que há versão nova.
 
 ## Importar fotos
@@ -125,7 +125,7 @@ Clique numa foto para abri-la em tela cheia. À direita fica o painel de informa
 
 ### Buscar fotos
 
-Digite na caixa do topo e tecle Enter. A busca procura em nomes de cidades, tags, álbuns, pessoas, câmeras, descrições e datas ("2025", "praia 2025", "Ana").
+Digite na caixa do topo e tecle Enter. A busca procura em nomes de cidades, tags, álbuns, pessoas, animais, câmeras, descrições e datas ("2025", "praia 2025", "Ana"). Também acha os animais pela espécie, mesmo sem nome: "cachorro", "cão", "gato", "pássaro", "cavalo".
 
 Na tela **Busca**, os filtros refinam o resultado:
 
@@ -227,6 +227,39 @@ Na página da pessoa:
 - **Juntar com…**: quando a mesma pessoa aparece duas vezes (por exemplo "Ana" e "Ana Paula"). Os rostos da outra passam para esta e a outra deixa de existir.
 - **Ocultar**: tira a pessoa da lista principal (ela fica em **Ocultas**). **Mostrar** traz de volta.
 - **Apagar pessoa**: os rostos voltam a ficar sem nome. As fotos continuam na biblioteca.
+
+## Animais
+
+### Como funciona a procura de animais
+
+Depois da importação, o SmartPhoto procura animais em cada foto, também no próprio PC e sem internet: cães, gatos, pássaros, cavalos, ovelhas, vacas, elefantes, ursos, zebras e girafas. Os animais da mesma espécie que se parecem são juntados em grupos na seção **Quem é?** da tela **Animais** (menu da esquerda), para você dar um nome a cada um, como faz com as pessoas.
+
+Nada é atribuído sozinho: cada foto só entra num animal com a sua confirmação. Não existe confirmação automática para animais.
+
+Animais muito parecidos, como dois cães pretos da mesma raça, podem cair no mesmo grupo. Confira o grupo antes de dar o nome e tire com o **✗** as fotos que forem de outro animal. Animais muito pequenos na foto são encontrados (e entram na busca pela espécie), mas só ganham nome se você disser.
+
+As bibliotecas criadas antes da versão 1.6.0 passam pela procura de animais sozinhas, em segundo plano, depois da atualização. Vídeos não passam pela procura.
+
+### Ver as fotos por espécie
+
+No topo da tela **Animais** ficam as espécies encontradas, com o número de fotos de cada uma (por exemplo **Cães (412)** e **Gatos (138)**). Clique numa espécie para ver só os animais e grupos dela e, embaixo, todas as fotos com essa espécie, com ou sem nome. **Todos** volta a mostrar tudo.
+
+### Dar nome a um animal
+
+1. Em **Animais**, desça até **Quem é?** e clique num grupo. O cartão mostra a espécie (Cão, Gato...).
+2. Confira as fotos. Se alguma não for o mesmo animal, clique no **✗** dela ("Não é esse animal").
+3. Digite o nome no campo **Nome**, ou escolha um animal da mesma espécie que já existe.
+4. Clique em **Nomear**.
+
+Para animais de outras pessoas, de rua ou desenhados, use **Não conheço (ignorar)**. Um animal e uma pessoa podem ter o mesmo nome, mas dois animais de espécies diferentes não.
+
+Numa foto aberta, o botão **Animais** (ou **Rostos e animais**, quando a foto tem os dois) mostra as caixas dos animais. Clique no animal para dar o nome, como num rosto.
+
+### Sugestões, renomear, juntar e apagar animais
+
+A página de cada animal funciona como a de uma pessoa: as sugestões de outras fotos parecidas (só da mesma espécie) aparecem para você confirmar ou dizer **Não é**, a faixa **Recortes** troca a foto do animal ou tira uma foto dele, e os botões **Renomear**, **Juntar com…** (só com animais da mesma espécie), **Ocultar** e **Apagar animal** ficam no topo.
+
+O nome dos animais também vai para o arquivo `.xmp` ao lado da foto, como palavra-chave "Animais|Nome".
 
 ## Tags, álbuns e locais
 
@@ -497,7 +530,7 @@ No aviso das tarefas, no topo, passe o mouse e clique em **Tentar de novo**. Se 
 
 - **Suas fotos**: na pasta da biblioteca que você escolheu, organizadas pela regra de pastas. Fotos de pastas adotadas ficam onde sempre estiveram.
 - **Banco, miniaturas e rostos**: na subpasta oculta `.smartphoto`, dentro da pasta da biblioteca. A lixeira do SmartPhoto também fica lá.
-- **Tags, álbuns, pessoas e correções**: também em arquivos `.xmp` ao lado de cada foto, para outros programas lerem.
+- **Tags, álbuns, pessoas, animais e correções**: também em arquivos `.xmp` ao lado de cada foto, para outros programas lerem.
 - **Configurações do app**: na pasta `dados`, dentro da pasta do SmartPhoto (junto com os registros de erro, em `dados\logs`).
 - **Originais de fotos editadas**: continuam na mesma pasta, ao lado da cópia `(editada).jpg`. No SmartPhoto aparece só a editada; no Windows Explorer você vê as duas.
 
