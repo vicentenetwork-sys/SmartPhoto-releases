@@ -9,7 +9,7 @@
 
 # SmartPhoto
 
-Gestor de fotos que roda no seu PC: importa e **organiza as fotos em pastas automaticamente**, encontra fotos por data, lugar, câmera, tags e pessoas, e **reconhece rostos**, tudo sem nuvem e sem internet. Você usa pelo navegador do PC e do celular, na rede de casa.
+Gestor de fotos que roda no seu PC: importa e **organiza as fotos em pastas automaticamente**, encontra fotos por data, lugar, câmera, tags e pessoas, e **reconhece rostos**, tudo sem nuvem e sem internet. Você usa pelo navegador do PC e do celular, em casa ou de fora, com usuário e senha.
 
 ## Baixar
 
@@ -37,7 +37,8 @@ Passo a passo de todas as funções: **[Manual de uso](MANUAL.md)** (o mesmo tex
 | Animais | Encontra cães, gatos e outros animais nas fotos, junta os parecidos de cada espécie para você dar um nome e busca por espécie ("cachorro", "gato"), tudo no próprio PC. |
 | iPhone e vídeos | HEIC, HEVC, Live Photos e vídeos com miniatura (pelos codecs do Windows). |
 | Outros programas | Tags, álbuns, cidade e pessoas também num arquivo `.xmp` ao lado de cada foto. |
-| Celular | Acesso seguro (HTTPS) pela rede de casa com pareamento por QR code; instale como app e envie fotos do celular. |
+| Segurança | Usuário e senha em todo lugar, autenticador de dois fatores (2FA), desbloqueio com a digital, vários usuários com papéis (administrador, padrão, só ver) e sessões que você encerra de longe. |
+| Celular e fora de casa | Acesso seguro (HTTPS) pela rede de casa e, com DDNS e certificado Let's Encrypt automático, de fora de casa (2FA obrigatório). Instale como app e envie fotos do celular. |
 | Atualização | Avisa quando há versão nova e atualiza com um clique, conferindo a assinatura. |
 | Serviço do Windows | Opcional: fica ligado mesmo sem ninguém entrar no PC, para o celular acessar a qualquer hora. |
 | Ajuda | Manual de uso dentro do app, com busca e imagens, e um botão "?" em cada tela. |

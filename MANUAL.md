@@ -1,8 +1,8 @@
 # Manual do SmartPhoto
 
-O SmartPhoto organiza as suas fotos e vídeos no seu próprio PC: importa de cartões, celulares e pastas, separa tudo em pastas por data, encontra fotos por lugar, câmera, tags e pessoas, reconhece rostos e encontra cães, gatos e outros animais. Nada vai para a nuvem e não precisa de internet. Você usa pelo navegador do PC e, na rede de casa, também pelo celular.
+O SmartPhoto organiza as suas fotos e vídeos no seu próprio PC: importa de cartões, celulares e pastas, separa tudo em pastas por data, encontra fotos por lugar, câmera, tags e pessoas, reconhece rostos e encontra cães, gatos e outros animais. Nada vai para a nuvem e não precisa de internet. Você usa pelo navegador do PC e também pelo celular, em casa ou de fora, sempre com usuário e senha.
 
-Este manual vale para a versão 1.6.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
+Este manual vale para a versão 2.0.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
 
 ## Primeiros passos
 
@@ -20,9 +20,21 @@ Este manual vale para a versão 1.6.0. Dentro do app, ele fica em **Ajuda**, no 
 
 Para abrir de novo depois, dê dois cliques no ícone da bandeja ou abra o **SmartPhoto.exe** outra vez. Para fechar, clique com o botão direito no ícone e escolha **Encerrar**.
 
+### Criar o seu acesso
+
+Desde a versão 2.0.0 o SmartPhoto pede usuário e senha, também no PC. Na primeira vez (ou na primeira vez depois de atualizar), o PC mostra a tela **Crie seu acesso**:
+
+![Tela Crie seu acesso](img/criar-acesso.png)
+
+1. Escolha um **usuário** (letras minúsculas, sem espaços, por exemplo `reginaldo`) e o seu **nome**.
+2. Escolha uma **senha** de pelo menos 10 caracteres. Uma frase curta é fácil de lembrar e difícil de adivinhar.
+3. O SmartPhoto mostra a **chave de recuperação**. Guarde-a (copie, baixe ou imprima): é com ela que você define uma senha nova se esquecer a sua. Para continuar, digite o trecho que a tela pede.
+
+Esse primeiro usuário é o **administrador**. Veja Segurança e acesso para o autenticador (2FA), a digital, outros usuários e o acesso de fora de casa.
+
 ### Escolher a pasta da biblioteca
 
-Na primeira vez, aparece a tela **Bem-vindo ao SmartPhoto**.
+Na primeira vez, depois de criar o acesso, aparece a tela **Bem-vindo ao SmartPhoto**.
 
 1. À esquerda, clique na unidade (por exemplo, o disco `D:`).
 2. À direita, entre na pasta onde a biblioteca vai ficar. Para criar uma pasta nova, use **Nova pasta**.
@@ -36,7 +48,7 @@ As fotos que você importar serão copiadas para essa pasta e organizadas em sub
 
 ### Conhecer a tela
 
-- **Menu da esquerda:** Biblioteca, Pessoas, Animais, Tags, Álbuns, Locais, Pastas, Duplicadas e Lixeira; depois Enviar fotos, Configurações, Ajuda e Sobre. Em telas estreitas, o menu abre pelo botão de três tracinhos no topo.
+- **Menu da esquerda:** Biblioteca, Pessoas, Animais, Tags, Álbuns, Locais, Pastas, Duplicadas e Lixeira; depois Enviar fotos, Configurações, Ajuda e Sobre. Embaixo fica o seu nome, com **Segurança**, **Bloquear agora** e **Sair**. Em telas estreitas, o menu abre pelo botão de três tracinhos no topo.
 - **Caixa de busca** no topo: digite e tecle Enter (por exemplo, "praia 2025").
 - **Importar**, no canto de cima à direita, para trazer fotos de uma pasta, cartão ou celular ligado pelo cabo.
 - **Tarefas em segundo plano:** depois de importar, o SmartPhoto gera miniaturas, encontra cidades, analisa rostos e procura animais. Enquanto isso, aparece no topo um aviso como "Gerando miniaturas · 120". Veja Importar fotos › Acompanhar as tarefas em segundo plano.
@@ -402,29 +414,96 @@ Na tela **Lixeira**, clique em **Esvaziar lixeira** e confirme em **Apagar de ve
 
 > **Atenção:** esvaziar a lixeira apaga os arquivos de vez, sem volta. Só funciona no PC.
 
+## Segurança e acesso
+
+O SmartPhoto pede usuário e senha em todo lugar: no PC, no celular em casa e de fora de casa. As fotos continuam como arquivos comuns no disco do PC; o login protege quem entra pelo navegador.
+
+### Entrar
+
+![Tela de login](img/entrar.png)
+
+1. Digite o **usuário** e a **senha** e clique em **Entrar**.
+2. Se você ativou o autenticador, digite o **código de 6 dígitos** do app. Marque **Confiar neste navegador por 15 dias** para não precisar do código neste aparelho por um tempo (em casa).
+3. **Manter conectado neste aparelho** evita digitar a senha toda vez. Use só em aparelhos seus.
+
+Depois de 5 senhas erradas seguidas, o SmartPhoto espera um pouco antes de deixar tentar de novo (30 segundos, depois 1, 5 e 15 minutos). Sem uso por um tempo (60 minutos, ajustável), ele pede a senha de novo.
+
+Para sair, clique no seu nome, embaixo do menu, e escolha **Sair**. Em **Configurações › Segurança › Sessões abertas** você vê onde está conectado e pode **Encerrar** um aparelho ou **Encerrar as outras**.
+
+### Autenticador (2FA)
+
+O autenticador pede, além da senha, um código que muda a cada 30 segundos num app do celular (Google Authenticator, Microsoft Authenticator ou outro). Em casa ele é opcional; **para entrar de fora de casa ele é obrigatório**.
+
+1. Vá em **Configurações › Segurança** e, em **Autenticador (2FA)**, clique em **Configurar**. Confirme a sua senha.
+2. No app do celular, adicione uma conta lendo o **QR code** (ou digite o código que aparece embaixo).
+3. Digite o código de 6 dígitos que o app mostra e confirme.
+4. Guarde os **10 códigos de recuperação**. Cada um vale uma vez e serve para entrar se o celular do autenticador sumir.
+
+![Autenticador em Configurações › Segurança](img/seguranca.png)
+
+### Digital e bloqueio
+
+O SmartPhoto **bloqueia sozinho** depois de 15 minutos sem mexer (ajustável em **Configurações › Segurança › Bloqueio**; 0 desliga). Para bloquear na hora, clique no seu nome e escolha **Bloquear agora**. Bloqueado, ele pede a **digital** ou a **senha** e volta para onde você estava.
+
+Para usar a digital (ou o Windows Hello no PC):
+
+1. Em **Configurações › Segurança › Digital**, clique em **Ativar neste aparelho** e confirme a senha.
+2. Encoste o dedo (ou olhe para a câmera do Windows Hello) quando o aparelho pedir.
+
+A digital só desbloqueia; para entrar continua valendo a senha. Ela não funciona quando o endereço é um número (IP): no PC abra **http://localhost:8760**; no celular use o endereço com o nome do PC (`nome-do-pc.local`) ou o endereço de fora de casa. Cada endereço pede uma ativação.
+
+### Usuários
+
+O administrador pode criar usuários para a família em **Configurações › Usuários**. Todos veem a mesma biblioteca; o **papel** decide o que cada um pode fazer:
+
+- **Administrador**: tudo, inclusive usuários, acesso, pastas, biblioteca e atualizações.
+- **Padrão**: ver, importar, enviar pelo celular, editar, dar nomes, álbuns, tags e mover para a lixeira.
+- **Só ver**: olhar, buscar e baixar.
+
+![Lista de usuários](img/usuarios.png)
+
+Ao criar um usuário, você define uma **senha temporária**; a pessoa troca por uma dela no primeiro login. Na mesma tela dá para mudar o papel, desativar, dar uma senha temporária nova ou **Zerar o 2FA** de quem perdeu o celular do autenticador.
+
+### Acesso de fora de casa
+
+Com o acesso de fora ligado, você abre o SmartPhoto de qualquer lugar por um endereço como `https://minhasfotos.ddns.net`.
+
+1. No roteador, crie um nome de **DDNS** (por exemplo, no-ip ou o DDNS do próprio roteador) e encaminhe a **porta externa 443** para a **porta 8761** deste PC. Reserve um IP fixo para o PC no roteador.
+2. Ative o **autenticador (2FA)** de cada usuário que vai entrar de fora (veja Autenticador).
+3. No PC, em **Configurações › Acesso**, ligue a **Rede de casa** e depois **Fora de casa**, digite o nome do DDNS e confirme a sua senha.
+4. O SmartPhoto pede sozinho um certificado **Let's Encrypt** para o endereço (alguns segundos) e o renova antes de vencer. Se der erro, confira o DDNS e a porta no roteador e clique em **Pedir certificado de novo**.
+
+De fora de casa, o código do autenticador é sempre pedido, as ações de administração ficam só em casa e cada entrada de fora aparece como aviso para o administrador no próximo acesso de casa.
+
+### Esqueci a senha
+
+No **PC**, na tela de login, clique em **Esqueci a senha** e digite a **chave de recuperação**, o usuário de um administrador e a senha nova. O autenticador (2FA) desse usuário é desligado; ative de novo depois. Outros usuários recebem uma senha temporária do administrador (veja Usuários).
+
+Para gerar uma chave nova (a antiga deixa de valer), use **Configurações › Segurança › Gerar nova chave de recuperação**.
+
+> Sem a senha e sem a chave: com o SmartPhoto encerrado, apague os arquivos `acesso.db` e `acesso.chave` da pasta `dados`. Na próxima abertura, o PC pede para criar o acesso de novo (usuários, sessões e digitais recomeçam; as fotos não mudam).
+
 ## Celular
 
-### Ligar o acesso pelo celular
+### Ligar o acesso pela rede de casa
 
-O celular acessa o SmartPhoto pela rede Wi-Fi de casa, com conexão segura (HTTPS). Só aparelhos que você parear conseguem entrar.
+O celular acessa o SmartPhoto pela rede Wi-Fi de casa, com conexão segura (HTTPS), e entra com usuário e senha.
 
-1. No PC, vá em **Configurações › Acesso pelo celular** e ligue a chave **Acesso pelo celular**.
-2. Clique em **Conectar um celular** (ou use **Conectar celular** no menu do ícone da bandeja).
-
-Se o Windows perguntar sobre o Firewall, permita o acesso em **redes privadas**.
+1. No PC, vá em **Configurações › Acesso** e ligue a chave **Rede de casa** (ou use **Conectar celular** no menu do ícone da bandeja).
+2. Se o Windows perguntar sobre o Firewall, permita o acesso em **redes privadas**.
 
 > Dica: reserve um IP fixo para o PC no roteador (reserva de DHCP). Assim o endereço não muda e o app no celular continua funcionando.
 
 ### Conectar um celular (QR code)
 
-Na tela **Acesso pelo celular**, siga os passos na ordem:
+Na tela **Acesso**, siga os passos na ordem:
 
 1. **Use o mesmo Wi-Fi**: o celular precisa estar na mesma rede que o PC.
 2. **Instale o certificado (só na primeira vez)**: leia o primeiro QR code com o celular para baixar o certificado e siga as instruções das abas **Android** ou **iPhone**. Sem ele, o endereço abre com um aviso de segurança e o app não pode ser instalado na tela inicial.
-3. **Leia o QR code com a câmera do celular**: o celular abre o SmartPhoto já autorizado. O código vale por alguns minutos e só para um aparelho; **Gerar outro** cria um novo.
+3. **Leia o QR code do endereço** com a câmera do celular e entre com o seu usuário e senha.
 4. **Instale o app na tela inicial**: no Android (Chrome), menu ⋮ › **Instalar app**; no iPhone (Safari), botão Compartilhar › **Adicionar à Tela de Início**.
 
-Depois disso, o celular aparece em **Aparelhos pareados** e não precisa ler o código de novo.
+O endereço do celular termina em **:8761** e começa com **https://** (por exemplo, `https://192.168.0.200:8761`). O endereço com **:8760** só funciona no próprio PC.
 
 ### Enviar fotos pelo celular
 
@@ -440,13 +519,9 @@ Se o Wi-Fi cair, o envio continua de onde parou. Fotos que já estão na bibliot
 
 ### Conectar outro computador
 
-Outro computador da casa não lê QR code. Na tela **Acesso pelo celular**, clique em **Copiar link** ao lado do QR code e abra esse link no navegador do outro computador (aceite o aviso de segurança).
+Outro computador da casa abre o mesmo endereço (`https://<IP do PC>:8761`) no navegador, aceita o aviso de segurança (ou instala o certificado) e entra com usuário e senha.
 
-### Remover um aparelho
-
-Em **Configurações › Acesso pelo celular › Aparelhos pareados**, clique em **Remover** ao lado do aparelho. Ele perde o acesso na hora; para usar de novo, é só ler um QR code novo.
-
-O que só dá para fazer no PC: importar de uma pasta, mudar configurações, esvaziar a lixeira, pausar tarefas e atualizar o SmartPhoto.
+O que só dá para fazer no PC: importar de uma pasta, mudar configurações, esvaziar a lixeira, pausar tarefas, atualizar o SmartPhoto e redefinir a senha esquecida.
 
 ## Configurações e atualizações
 
@@ -510,7 +585,7 @@ As fotos já estavam importadas; as miniaturas e prévias aparecem depois disso.
 
 O endereço salvo no celular não é mais o do PC (o roteador deu outro IP, por exemplo). A página mostra os endereços certos: abra um deles. Para não acontecer de novo, reserve um IP fixo para o PC no roteador.
 
-Se o celular mostrar "Este aparelho ainda não está pareado", conecte-o de novo pelo QR code (veja Celular › Conectar um celular).
+Se a tela ficar preta ou não abrir, confira se o endereço começa com **https://** e termina em **:8761**: o endereço com **:8760** só funciona no próprio PC.
 
 ### A tela ficou em "Atualizando…"
 
@@ -532,13 +607,14 @@ No aviso das tarefas, no topo, passe o mouse e clique em **Tentar de novo**. Se 
 - **Banco, miniaturas e rostos**: na subpasta oculta `.smartphoto`, dentro da pasta da biblioteca. A lixeira do SmartPhoto também fica lá.
 - **Tags, álbuns, pessoas, animais e correções**: também em arquivos `.xmp` ao lado de cada foto, para outros programas lerem.
 - **Configurações do app**: na pasta `dados`, dentro da pasta do SmartPhoto (junto com os registros de erro, em `dados\logs`).
+- **Usuários, senhas e sessões**: em `dados\acesso.db` e `dados\acesso.chave` (as senhas ficam guardadas só como resumo cifrado, nunca em texto).
 - **Originais de fotos editadas**: continuam na mesma pasta, ao lado da cópia `(editada).jpg`. No SmartPhoto aparece só a editada; no Windows Explorer você vê as duas.
 
 ### Como fazer backup
 
 1. Encerre o SmartPhoto (botão direito no ícone da bandeja › **Encerrar**, ou **Parar o serviço** se ele estiver rodando como serviço).
 2. Copie a pasta da biblioteca inteira, **incluindo a subpasta oculta `.smartphoto`**, para um HD externo.
-3. Copie também a pasta `dados` do SmartPhoto, se quiser guardar as configurações e os aparelhos pareados.
+3. Copie também a pasta `dados` do SmartPhoto, se quiser guardar as configurações e os usuários.
 
 O SmartPhoto também faz sozinho uma cópia do banco de dados antes de reorganizar a biblioteca, dentro de `.smartphoto\backups`.
 
