@@ -2,7 +2,7 @@
 
 O SmartPhoto organiza as suas fotos e vídeos no seu próprio PC: importa de cartões, celulares e pastas, separa tudo em pastas por data, encontra fotos por lugar, câmera, tags e pessoas, reconhece rostos e encontra cães, gatos e outros animais. Nada vai para a nuvem e não precisa de internet. Você usa pelo navegador do PC e também pelo celular, em casa ou de fora, sempre com usuário e senha.
 
-Este manual vale para a versão 2.0.1. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
+Este manual vale para a versão 2.1.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
 
 ## Primeiros passos
 
@@ -510,9 +510,30 @@ Na tela **Acesso**, siga os passos na ordem:
 1. **Use o mesmo Wi-Fi**: o celular precisa estar na mesma rede que o PC.
 2. **Instale o certificado (só na primeira vez)**: leia o primeiro QR code com o celular para baixar o certificado e siga as instruções das abas **Android** ou **iPhone**. Sem ele, o endereço abre com um aviso de segurança e o app não pode ser instalado na tela inicial.
 3. **Leia o QR code do endereço** com a câmera do celular e entre com o seu usuário e senha.
-4. **Instale o app na tela inicial**: no Android (Chrome), menu ⋮ › **Instalar app**; no iPhone (Safari), botão Compartilhar › **Adicionar à Tela de Início**.
+4. **Instale o app no celular**: veja a seção abaixo.
 
 O endereço do celular termina em **:8761** e começa com **https://** (por exemplo, `https://192.168.0.200:8761`). O endereço com **:8760** só funciona no próprio PC.
+
+### Instalar como app no celular
+
+O SmartPhoto se instala no celular como um app, pelo próprio navegador (não é preciso loja nem APK). Instalado, ele abre em tela cheia, sem a barra do navegador, com ícone na tela inicial.
+
+1. Abra o SmartPhoto no celular e entre com o seu usuário e senha.
+2. Na **Biblioteca**, toque em **Instalar** no aviso **Instale o SmartPhoto** (ou em **Instalar o app**, no menu ☰).
+   - **Android (Chrome)**: confirme em **Instalar** na janela do navegador.
+   - **iPhone (Safari)**: toque em **Como instalar** e siga os passos: botão Compartilhar › **Adicionar à Tela de Início** › **Adicionar**.
+3. Abra o SmartPhoto pelo ícone na tela inicial.
+
+![Aviso Instale o SmartPhoto na Biblioteca do celular](img/celular-instalar.png)
+
+Se o aviso disser **Para instalar como app, instale antes o certificado**, o celular ainda não confia no SmartPhoto: toque em **Ver como**, baixe o certificado e siga os passos do Android ou do iPhone. Sem o certificado, o navegador só cria um atalho (que abre dentro do navegador). No Android, se aparecer **Adicionar à tela inicial**, escolha **Instalar**, não **Criar atalho**.
+
+Com **Agora não**, o aviso some por 30 dias; o item **Instalar o app** continua no menu.
+
+No app instalado:
+
+- Quando sai uma versão nova, aparece **Nova versão do SmartPhoto**. Toque em **Atualizar** quando quiser; a tela recarrega.
+- Se o celular não alcança o PC (fora do Wi-Fi de casa sem o acesso de fora, ou PC desligado), aparece **Sem conexão com o PC**. As fotos voltam sozinhas quando a conexão volta, ou toque em **Tentar de novo**.
 
 ### Enviar fotos pelo celular
 
