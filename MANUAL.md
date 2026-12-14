@@ -2,7 +2,7 @@
 
 O SmartPhoto organiza as suas fotos e vídeos no seu próprio PC: importa de cartões, celulares e pastas, separa tudo em pastas por data, encontra fotos por lugar, câmera, tags e pessoas, reconhece rostos e encontra cães, gatos e outros animais. Nada vai para a nuvem e não precisa de internet. Você usa pelo navegador do PC e também pelo celular, em casa ou de fora, sempre com usuário e senha.
 
-Este manual vale para a versão 2.0.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
+Este manual vale para a versão 2.0.1. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
 
 ## Primeiros passos
 
@@ -466,12 +466,21 @@ Ao criar um usuário, você define uma **senha temporária**; a pessoa troca por
 
 ### Acesso de fora de casa
 
-Com o acesso de fora ligado, você abre o SmartPhoto de qualquer lugar por um endereço como `https://minhasfotos.ddns.net`.
+Com o acesso de fora ligado, você abre o SmartPhoto de qualquer lugar por um endereço como `https://minhasfotos.ddns.net:47213`.
 
-1. No roteador, crie um nome de **DDNS** (por exemplo, no-ip ou o DDNS do próprio roteador) e encaminhe a **porta externa 443** para a **porta 8761** deste PC. Reserve um IP fixo para o PC no roteador.
+1. No roteador, crie um nome de **DDNS** (por exemplo, no-ip ou o DDNS do próprio roteador). Reserve um IP fixo para o PC no roteador.
 2. Ative o **autenticador (2FA)** de cada usuário que vai entrar de fora (veja Autenticador).
-3. No PC, em **Configurações › Acesso**, ligue a **Rede de casa** e depois **Fora de casa**, digite o nome do DDNS e confirme a sua senha.
-4. O SmartPhoto pede sozinho um certificado **Let's Encrypt** para o endereço (alguns segundos) e o renova antes de vencer. Se der erro, confira o DDNS e a porta no roteador e clique em **Pedir certificado de novo**.
+3. No PC, em **Configurações › Acesso**, ligue a **Rede de casa** e depois **Fora de casa** e digite o nome do DDNS.
+4. Em **Porta externa**, fica uma porta alta sorteada (por exemplo 47213). Se quiser outra, digite ou clique em **Sortear outra**.
+5. Escolha o **Certificado** (veja abaixo) e clique em **Salvar**. Confirme a sua senha.
+6. No roteador, encaminhe a **porta externa** que aparece na tela para a **porta 8761** deste PC (TCP).
+
+Os dois tipos de certificado:
+
+- **Certificado do SmartPhoto** (qualquer porta): criado no próprio PC e válido só para o nome do seu DDNS. Cada aparelho que vai abrir de fora instala esse certificado uma vez: em casa, leia o QR code da seção **Fora de casa** com o celular e siga as mesmas instruções do certificado da rede de casa (abas **Android** ou **iPhone**). É outro certificado, diferente do da rede de casa. Se você trocar o nome do DDNS, instale o novo.
+- **Let's Encrypt** (só com a porta 443): abre em qualquer navegador sem instalar nada. O SmartPhoto pede o certificado sozinho (alguns segundos) e o renova antes de vencer. Ele exige a porta 443, porque a validação do Let's Encrypt sempre chega por ela. Se der erro, confira o DDNS e a porta no roteador e clique em **Pedir certificado de novo**.
+
+> Uma porta alta e diferente da 443 diminui as tentativas automáticas de robôs da internet, mas não é proteção de verdade: quem protege é a senha com o autenticador (2FA).
 
 De fora de casa, o código do autenticador é sempre pedido, as ações de administração ficam só em casa e cada entrada de fora aparece como aviso para o administrador no próximo acesso de casa.
 
