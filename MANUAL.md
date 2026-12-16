@@ -50,16 +50,16 @@ As fotos que você importar serão copiadas para essa pasta e organizadas em sub
 
 - **Menu da esquerda:** Biblioteca, Pessoas, Animais, Tags, Álbuns, Locais, Pastas, Duplicadas e Lixeira; depois Enviar fotos, Configurações, Ajuda e Sobre. Embaixo fica o seu nome, com **Segurança**, **Bloquear agora** e **Sair**. Em telas estreitas, o menu abre pelo botão de três tracinhos no topo.
 - **Caixa de busca** no topo: digite e tecle Enter (por exemplo, "praia 2025").
-- **Importar**, no canto de cima à direita, para trazer fotos de uma pasta, cartão ou celular ligado pelo cabo.
+- **Importar**, no canto de cima à direita, para trazer fotos de uma pasta, cartão ou pendrive. As do celular vão por **Enviar fotos**, no próprio celular.
 - **Tarefas em segundo plano:** depois de importar, o SmartPhoto gera miniaturas, encontra cidades, analisa rostos e procura animais. Enquanto isso, aparece no topo um aviso como "Gerando miniaturas · 120". Veja Importar fotos › Acompanhar as tarefas em segundo plano.
 - Uma bolinha vermelha em **Configurações** avisa que há versão nova.
 
 ## Importar fotos
 
-### Importar de um cartão, celular pelo cabo ou pasta
+### Importar de um cartão, pendrive ou pasta
 
 1. Clique em **Importar**, no topo.
-2. Em **De onde vêm as fotos**, escolha a pasta. Um cartão de memória ou um celular ligado pelo cabo aparece como uma unidade na lista da esquerda; no celular, procure a pasta `DCIM`.
+2. Em **De onde vêm as fotos**, escolha a pasta. Um cartão de memória ou um pendrive aparece como uma unidade na lista da esquerda; nos cartões de câmera, procure a pasta `DCIM`.
 3. Se quiser, preencha **Tags para este lote** (marcam as fotos para a busca, por exemplo "Praia") e **Álbum (opcional)** (escolha um álbum ou digite um nome novo).
 4. Clique em **Analisar**.
 5. Confira a **prévia**: quantos arquivos são novos, quantos são duplicados (serão pulados) e a árvore **Para onde vão**, com as pastas que serão criadas.
@@ -69,7 +69,18 @@ As fotos que você importar serão copiadas para essa pasta e organizadas em sub
 
 Durante a cópia, cada arquivo é conferido antes de entrar na biblioteca. Você pode clicar em **Parar** e depois em **Continuar**, mesmo que o PC tenha desligado no meio. No fim aparece **Importação concluída**, com os botões **Importar mais** e **Ver na biblioteca**.
 
+> **Celular ligado pelo cabo:** o Windows não dá uma letra de unidade ao celular, por isso ele não aparece na lista. Use **Enviar fotos** no próprio celular (veja Celular › Enviar fotos pelo celular) ou copie antes as fotos para uma pasta do PC pelo Windows Explorer e importe essa pasta.
+
 > Os originais nunca são alterados: o SmartPhoto só copia. Fotos que já estão na biblioteca são reconhecidas pelo conteúdo e puladas, mesmo com outro nome.
+
+### Fotos recebidas que não entraram
+
+Se um envio do celular chegou ao PC, mas não entrou na biblioteca, a tela **Importar** do PC mostra o quadro **Fotos recebidas que não entraram**, com a data, a quantidade e o tamanho de cada envio.
+
+- **Importar agora** traz as fotos para a biblioteca, com as tags e o álbum do envio. As que já estão lá são puladas.
+- **Descartar…** apaga essas fotos do PC de vez, sem passar pela lixeira. Só aparece para o administrador.
+
+Envios que pararam no meio não aparecem aqui: os pedaços incompletos são apagados depois de 7 dias sem atividade. As fotos originais continuam no celular.
 
 ### Importar do Google Takeout
 
@@ -406,7 +417,7 @@ A importação já pula fotos repetidas. A tela **Duplicadas** mostra cópias qu
 - Selecione as fotos e use **Mover para a lixeira**, ou use o botão no rodapé do painel da foto.
 - Na tela **Lixeira**, selecione e use **Restaurar** para trazer de volta.
 
-A lixeira é do próprio SmartPhoto: os arquivos ficam numa pasta interna da biblioteca até você esvaziar.
+A lixeira é do próprio SmartPhoto: os arquivos ficam numa pasta interna da biblioteca até você esvaziar. Se a foto vem de uma pasta adotada em outro disco, a cópia é conferida antes de a foto sair de lá. Se o PC desligar no meio, o SmartPhoto acerta tudo na próxima abertura.
 
 ### Esvaziar a lixeira
 
@@ -458,7 +469,7 @@ O administrador pode criar usuários para a família em **Configurações › Us
 
 - **Administrador**: tudo, inclusive usuários, acesso, pastas, biblioteca e atualizações.
 - **Padrão**: ver, importar, enviar pelo celular, editar, dar nomes, álbuns, tags e mover para a lixeira.
-- **Só ver**: olhar, buscar e baixar.
+- **Só ver**: olhar, buscar e baixar. Não vê as pastas do disco do PC.
 
 ![Lista de usuários](img/usuarios.png)
 
@@ -481,6 +492,14 @@ Os dois tipos de certificado:
 - **Let's Encrypt** (só com a porta 443): abre em qualquer navegador sem instalar nada. O SmartPhoto pede o certificado sozinho (alguns segundos) e o renova antes de vencer. Ele exige a porta 443, porque a validação do Let's Encrypt sempre chega por ela. Se der erro, confira o DDNS e a porta no roteador e clique em **Pedir certificado de novo**.
 
 > Uma porta alta e diferente da 443 diminui as tentativas automáticas de robôs da internet, mas não é proteção de verdade: quem protege é a senha com o autenticador (2FA).
+
+Contam como **de fora de casa**:
+
+- quem chega pela internet;
+- quem abre pelo **endereço do DDNS**, mesmo estando em casa;
+- quem chega com o IP do próprio roteador, pois alguns roteadores trocam o IP de quem vem da internet pelo deles.
+
+Em casa, para usar as regras de casa, abra pelo IP ou pelo nome do PC (`https://<IP do PC>:8761`).
 
 De fora de casa, o código do autenticador é sempre pedido, as ações de administração ficam só em casa e cada entrada de fora aparece como aviso para o administrador no próximo acesso de casa.
 
@@ -542,6 +561,8 @@ No app instalado:
 3. Se quiser, preencha **Tags (opcional)** e **Álbum (opcional)**.
 4. Toque em **Enviar N arquivos** e mantenha a tela aberta.
 5. Quando o envio termina, a importação começa sozinha no PC. Depois aparece **Fotos na biblioteca**.
+
+Se outra importação estiver rodando no PC, aparece **As fotos já estão no PC**: elas esperam na fila e entram sozinhas quando a outra terminar, mesmo que o SmartPhoto reinicie. Pode fechar a tela.
 
 Se o Wi-Fi cair, o envio continua de onde parou. Fotos que já estão na biblioteca são puladas.
 
