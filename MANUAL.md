@@ -73,6 +73,10 @@ Durante a cópia, cada arquivo é conferido antes de entrar na biblioteca. Você
 
 > Os originais nunca são alterados: o SmartPhoto só copia. Fotos que já estão na biblioteca são reconhecidas pelo conteúdo e puladas, mesmo com outro nome.
 
+### Fotos que você já apagou
+
+Se o cartão, a pasta ou o Takeout tem fotos que você já apagou da biblioteca, elas ficam de fora, e a prévia mostra quantas são em **Já apagadas por você (ficam de fora)**. Para trazê-las de volta, clique em **Trazer as N mesmo assim** antes de importar. Valem as fotos apagadas de vez e as que estão na lixeira.
+
 ### Fotos recebidas que não entraram
 
 Se um envio do celular chegou ao PC, mas não entrou na biblioteca, a tela **Importar** do PC mostra o quadro **Fotos recebidas que não entraram**, com a data, a quantidade e o tamanho de cada envio.
@@ -135,16 +139,31 @@ Clique numa foto para abri-la em tela cheia. À direita fica o painel de informa
 - **Rostos** mostra os rostos encontrados; clique num rosto para dizer quem é.
 - **Live** toca o vídeo curto de uma Live Photo.
 - **Abrir original** abre o arquivo original numa aba nova (em HEIC, **Baixar original**).
-- No painel, dá para adicionar tags e álbuns direto, copiar o caminho do arquivo e usar **Editar** e **Editar informações**.
+- No painel, dá para adicionar tags e álbuns direto, copiar o caminho do arquivo e usar **Editar**, **Editar informações** e **Compartilhar**.
 
 ### Selecionar várias fotos
 
 1. Passe o mouse numa foto e clique no círculo do canto de cima, à esquerda. No celular, o círculo fica sempre visível.
 2. Com uma foto selecionada, clicar em outras fotos também seleciona. **Shift + clique** seleciona tudo entre a última foto marcada e a clicada.
-3. A barra embaixo mostra quantas fotos estão selecionadas e as ações: **Adicionar tags**, **Remover tags**, **Adicionar ao álbum**, **Editar informações**, **Trazer para a biblioteca** (só para fotos de pastas adotadas) e **Mover para a lixeira**.
+3. A barra embaixo mostra quantas fotos estão selecionadas e as ações: **Compartilhar**, **Baixar .zip**, **Adicionar tags**, **Remover tags**, **Adicionar ao álbum**, **Editar informações**, **Trazer para a biblioteca** (só para fotos de pastas adotadas) e **Mover para a lixeira**.
 4. O X da barra (ou **Esc**) limpa a seleção.
 
 ![Fotos selecionadas com a barra de ações embaixo](img/selecao.png)
+
+### Compartilhar e baixar várias
+
+1. Selecione as fotos (ou abra uma só).
+2. Clique em **Compartilhar**, para mandar por um app do aparelho (WhatsApp, e-mail e outros), ou em **Baixar .zip**, para salvar todas num arquivo.
+3. Escolha como elas vão:
+   - **Boa para enviar**: JPEG menor, que abre em qualquer aparelho, sem o local e sem os dados da câmera. Serve também para fotos HEIC.
+   - **Original**: o arquivo completo. Leva o local onde a foto foi tirada.
+4. Confirme. No celular, se aparecer **Tudo pronto**, toque em **Compartilhar** mais uma vez.
+
+![Opções para baixar ou compartilhar as fotos selecionadas](img/compartilhar.png)
+
+- Dá para compartilhar até 30 por vez. Para mais, use o **.zip**.
+- Vídeos vão sempre como estão, com o local, se a câmera gravou.
+- **Compartilhar** só aparece nos navegadores que permitem. **Baixar .zip** aparece sempre que há fotos selecionadas.
 
 ### Buscar fotos
 
@@ -469,7 +488,7 @@ O administrador pode criar usuários para a família em **Configurações › Us
 
 - **Administrador**: tudo, inclusive usuários, acesso, pastas, biblioteca e atualizações.
 - **Padrão**: ver, importar, enviar pelo celular, editar, dar nomes, álbuns, tags e mover para a lixeira.
-- **Só ver**: olhar, buscar e baixar. Não vê as pastas do disco do PC.
+- **Só ver**: olhar, buscar, compartilhar e baixar. Não vê as pastas do disco do PC.
 
 ![Lista de usuários](img/usuarios.png)
 
@@ -566,6 +585,8 @@ Se outra importação estiver rodando no PC, aparece **As fotos já estão no PC
 
 Se o Wi-Fi cair, o envio continua de onde parou. Fotos que já estão na biblioteca são puladas.
 
+Fotos que você já apagou da biblioteca ficam de fora: no fim do envio aparece quantas são, com o botão **Trazer mesmo assim**.
+
 > Dica: no iPhone, as fotos HEIC podem chegar convertidas em JPEG. Para manter os originais, toque em **Opções** na tela de escolha das fotos e marque **Atual** em vez de **Mais compatível**.
 
 ### Conectar outro computador
@@ -621,6 +642,51 @@ Em **Configurações › Biblioteca**, **Trocar biblioteca** faz o SmartPhoto us
 
 Em **Configurações › Geral › Tema**: **Sistema** (segue o Windows), **Claro** ou **Escuro**.
 
+## Cópias de segurança
+
+As cópias ficam em **Configurações › Cópias**, só no PC e para o administrador.
+
+### Copiar as fotos para outro disco
+
+1. Conecte um HD externo (ou use outro disco do PC).
+2. Em **Cópia em outro disco**, clique em **Escolher o disco…**, abra a unidade e clique em **Copiar para cá**. A cópia fica na pasta `SmartPhoto-copia`; o resto do disco não é mexido.
+3. A primeira cópia começa na hora e pode levar horas. Você pode continuar usando o SmartPhoto, ou clicar em **Parar**: ela continua de onde parou.
+
+![Cópia em outro disco e cópias do banco](img/copias.png)
+
+Depois disso, só o que mudou é copiado:
+
+- **Copiar sozinho** copia quando o disco é conectado e, se ele ficar conectado, uma vez por dia. **Copiar agora** copia na hora.
+- Cada arquivo copiado é lido de volta e conferido.
+- **Incluir as pastas adotadas** copia também as fotos que ficam fora da pasta da biblioteca.
+- **Incluir usuários e configurações** leva também as chaves de acesso. Marque só se o disco ficar guardado com você.
+- **Avisar na Biblioteca depois de** 14 dias sem cópia: mude o número se quiser.
+
+A cópia não pode ficar no mesmo disco da biblioteca, numa pasta de rede nem no OneDrive.
+
+> **O que você apaga:** quando uma foto sai da biblioteca de vez, ela vai para a pasta `Apagadas` da cópia e fica lá por 90 dias. Dá para pegá-la de volta pelo Windows Explorer.
+
+### Conferir a cópia
+
+**Conferir a cópia** relê todos os arquivos do disco da cópia e mostra os que estragaram. Depois, **Copiar agora** copia esses de novo. Com muitas fotos, pode levar horas.
+
+### Usar a cópia se o disco do PC quebrar
+
+1. Conecte o disco da cópia num PC com o SmartPhoto.
+2. Copie a pasta `SmartPhoto-copia\Biblioteca` inteira para o disco interno, com a subpasta oculta `.smartphoto`.
+3. No SmartPhoto, escolha essa pasta como biblioteca. Ele confere as fotos e refaz as miniaturas.
+
+As pastas adotadas estão em `SmartPhoto-copia\Adotadas`: copie-as para o disco interno e adote-as de novo.
+
+### Restaurar o banco
+
+O banco guarda álbuns, pessoas, tags e tudo o que o SmartPhoto sabe das fotos. Ele é copiado uma vez por dia, no mesmo disco da biblioteca. Ficam 7 cópias diárias e 4 semanais.
+
+1. Em **Cópias do banco**, escolha o dia e clique em **Restaurar…**.
+2. Confirme em **Restaurar**.
+
+Nenhuma foto é apagada, e o banco atual é guardado antes. Depois, o SmartPhoto confere as fotos do disco: as que entraram depois da cópia são incluídas de novo, e tags, álbuns, pessoas, descrições, datas e locais voltam pelos arquivos `.xmp`. Configurações da biblioteca mudadas depois da cópia precisam ser refeitas.
+
 ## Problemas comuns
 
 ### Fotos HEIC ou vídeos não aparecem
@@ -646,6 +712,8 @@ Espere alguns minutos. Se nada mudar, clique com o botão direito no ícone da b
 
 Aparece quando o disco da biblioteca não está conectado ou outro SmartPhoto está usando a mesma pasta. Confira o disco e clique em **Tentar de novo**, ou use **Escolher outra pasta**.
 
+Se a mensagem diz que o banco de dados está danificado, as suas fotos continuam na pasta. Clique em **Restaurar esta cópia** para voltar à cópia mais recente do banco, ou em **Ver outras** para escolher o dia.
+
 ### Uma tarefa ficou com erro
 
 No aviso das tarefas, no topo, passe o mouse e clique em **Tentar de novo**. Se o erro continuar, os detalhes ficam nos arquivos da pasta `dados\logs`, dentro da pasta do SmartPhoto.
@@ -663,11 +731,13 @@ No aviso das tarefas, no topo, passe o mouse e clique em **Tentar de novo**. Se 
 
 ### Como fazer backup
 
+O jeito mais simples é a cópia automática em outro disco (veja Cópias de segurança). Para copiar tudo à mão:
+
 1. Encerre o SmartPhoto (botão direito no ícone da bandeja › **Encerrar**, ou **Parar o serviço** se ele estiver rodando como serviço).
 2. Copie a pasta da biblioteca inteira, **incluindo a subpasta oculta `.smartphoto`**, para um HD externo.
 3. Copie também a pasta `dados` do SmartPhoto, se quiser guardar as configurações e os usuários.
 
-O SmartPhoto também faz sozinho uma cópia do banco de dados antes de reorganizar a biblioteca, dentro de `.smartphoto\backups`.
+As cópias diárias do banco, e as feitas antes de reorganizar ou atualizar, ficam dentro de `.smartphoto\backups`.
 
 ### Mudar o SmartPhoto de lugar
 

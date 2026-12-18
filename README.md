@@ -39,6 +39,8 @@ Passo a passo de todas as funções: **[Manual de uso](MANUAL.md)** (o mesmo tex
 | Outros programas | Tags, álbuns, cidade e pessoas também num arquivo `.xmp` ao lado de cada foto. |
 | Segurança | Usuário e senha em todo lugar, autenticador de dois fatores (2FA), desbloqueio com a digital, vários usuários com papéis (administrador, padrão, só ver) e sessões que você encerra de longe. |
 | Celular e fora de casa | Acesso seguro (HTTPS) pela rede de casa e, com DDNS, de fora de casa (2FA obrigatório), na porta que você escolher (certificado do SmartPhoto) ou na 443 com Let's Encrypt automático. Instale como app e envie fotos do celular. |
+| Cópias de segurança | Cópia conferida das fotos em outro disco, sozinha ao conectar o HD externo, e cópia diária do banco com **Restaurar**. O que você apaga fica mais 90 dias na cópia. |
+| Compartilhar | Mande várias fotos pelos apps do celular ou baixe um .zip, em JPEG sem o local e sem os dados da câmera, ou no original. |
 | Atualização | Avisa quando há versão nova e atualiza com um clique, conferindo a assinatura. |
 | Serviço do Windows | Opcional: fica ligado mesmo sem ninguém entrar no PC, para o celular acessar a qualquer hora. |
 | Ajuda | Manual de uso dentro do app, com busca e imagens, e um botão "?" em cada tela. |
