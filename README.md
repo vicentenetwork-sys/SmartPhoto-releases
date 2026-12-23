@@ -26,11 +26,12 @@ Passo a passo de todas as funções: **[Manual de uso](MANUAL.md)** (o mesmo tex
 | Função | Como funciona |
 |---|---|
 | Organização automática | Importa de cartões, celular ou pastas e copia em pastas por regra (padrão Ano / Mês / Dia / Álbum; as tags servem para a busca). Prévia antes, cópia conferida, duplicadas puladas, retomada se o PC desligar. |
+| Entrada | O que chega espera separado da biblioteca: você aprova, exclui, põe tags e álbum e resolve as parecidas antes de guardar. |
 | Reorganizar | Mude a regra e reorganize a biblioteca com prévia; dá para desfazer. |
 | Adotar pastas | Pastas que você já organiza entram na biblioteca onde estão, sem copiar nem mover. |
 | Google Fotos | Importa o Google Takeout direto dos zips, com datas, locais, descrições, favoritas e álbuns dos `.json` do Google; a lixeira fica de fora. |
 | Busca | Por texto (nome, tag, álbum, cidade, câmera, mês, pessoa) e filtros por período, câmera, lugar e tipo. |
-| Escolher as melhores | Revise a última importação uma foto por vez, pelo teclado ou pelo celular, marque favoritas com o coração e junte rajadas e fotos parecidas, com a mais nítida sugerida. |
+| Escolher as melhores | Revise o que chegou uma foto por vez, pelo teclado ou pelo celular, marque favoritas com o coração e junte rajadas e fotos parecidas, com a mais nítida sugerida. |
 | Lugares | Nome da cidade a partir do GPS da foto, sem internet. |
 | Editar informações | Corrija data e hora, descrição e local de uma foto ou de várias de uma vez (deslocar as datas mantém a ordem); a foto vai para a pasta do dia certo. |
 | Editor de foto | Brilho, contraste, realces, sombras, saturação, temperatura, nitidez, automático, corte, giro e endireitar. Salva uma cópia "(editada).jpg" e guarda a original; dá para voltar. |
@@ -39,7 +40,7 @@ Passo a passo de todas as funções: **[Manual de uso](MANUAL.md)** (o mesmo tex
 | iPhone e vídeos | HEIC, HEVC, Live Photos e vídeos com miniatura (pelos codecs do Windows). |
 | Outros programas | Tags, álbuns, cidade e pessoas também num arquivo `.xmp` ao lado de cada foto. |
 | Segurança | Usuário e senha em todo lugar, autenticador de dois fatores (2FA), desbloqueio com a digital, vários usuários com papéis (administrador, padrão, só ver) e sessões que você encerra de longe. |
-| Celular e fora de casa | Acesso seguro (HTTPS) pela rede de casa e, com DDNS, de fora de casa (2FA obrigatório), na porta que você escolher (certificado do SmartPhoto) ou na 443 com Let's Encrypt automático. Instale como app e envie fotos do celular. |
+| Celular e fora de casa | Acesso seguro (HTTPS) pela rede de casa e, com DDNS, de fora de casa (2FA obrigatório), na porta que você escolher (certificado do SmartPhoto) ou na 443 com Let's Encrypt automático. Instale como app, envie fotos do celular e veja quais já pode apagar dele. |
 | Cópias de segurança | Cópia conferida das fotos em outro disco, sozinha ao conectar o HD externo, e cópia diária do banco com **Restaurar**. O que você apaga fica mais 90 dias na cópia. |
 | Compartilhar | Mande várias fotos pelos apps do celular ou baixe um .zip, em JPEG sem o local e sem os dados da câmera, ou no original. |
 | Atualização | Avisa quando há versão nova e atualiza com um clique, conferindo a assinatura. |

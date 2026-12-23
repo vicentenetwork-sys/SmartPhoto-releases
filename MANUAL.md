@@ -2,7 +2,7 @@
 
 O SmartPhoto organiza as suas fotos e vídeos no seu próprio PC: importa de cartões, celulares e pastas, separa tudo em pastas por data, encontra fotos por lugar, câmera, tags e pessoas, reconhece rostos e encontra cães, gatos e outros animais. Nada vai para a nuvem e não precisa de internet. Você usa pelo navegador do PC e também pelo celular, em casa ou de fora, sempre com usuário e senha.
 
-Este manual vale para a versão 2.1.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
+Este manual vale para a versão 2.4.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
 
 ## Primeiros passos
 
@@ -48,7 +48,7 @@ As fotos que você importar serão copiadas para essa pasta e organizadas em sub
 
 ### Conhecer a tela
 
-- **Menu da esquerda:** Biblioteca, Pessoas, Animais, Tags, Álbuns, Locais, Pastas, Duplicadas e Lixeira; depois Enviar fotos, Configurações, Ajuda e Sobre. Embaixo fica o seu nome, com **Segurança**, **Bloquear agora** e **Sair**. Em telas estreitas, o menu abre pelo botão de três tracinhos no topo.
+- **Menu da esquerda:** Biblioteca, Entrada (com a quantidade de fotos esperando), Pessoas, Animais, Tags, Álbuns, Locais, Pastas, Duplicadas e Lixeira; depois Enviar fotos, Liberar espaço (só no celular), Configurações, Ajuda e Sobre. Embaixo fica o seu nome, com **Segurança**, **Bloquear agora** e **Sair**. Em telas estreitas, o menu abre pelo botão de três tracinhos no topo.
 - **Caixa de busca** no topo: digite e tecle Enter (por exemplo, "praia 2025").
 - **Importar**, no canto de cima à direita, para trazer fotos de uma pasta, cartão ou pendrive. As do celular vão por **Enviar fotos**, no próprio celular.
 - **Tarefas em segundo plano:** depois de importar, o SmartPhoto gera miniaturas, encontra cidades, analisa rostos e procura animais. Enquanto isso, aparece no topo um aviso como "Gerando miniaturas · 120". Veja Importar fotos › Acompanhar as tarefas em segundo plano.
@@ -61,13 +61,14 @@ As fotos que você importar serão copiadas para essa pasta e organizadas em sub
 1. Clique em **Importar**, no topo.
 2. Em **De onde vêm as fotos**, escolha a pasta. Um cartão de memória ou um pendrive aparece como uma unidade na lista da esquerda; nos cartões de câmera, procure a pasta `DCIM`.
 3. Se quiser, preencha **Tags para este lote** (marcam as fotos para a busca, por exemplo "Praia") e **Álbum (opcional)** (escolha um álbum ou digite um nome novo).
-4. Clique em **Analisar**.
-5. Confira a **prévia**: quantos arquivos são novos, quantos são duplicados (serão pulados) e a árvore **Para onde vão**, com as pastas que serão criadas.
-6. Clique em **Importar N arquivos**. Ou em **Descartar**, se mudou de ideia.
+4. Para pular a Entrada, marque **Direto para a biblioteca**. Sem marcar, as fotos esperam na **Entrada** até você aprovar (veja Entrada).
+5. Clique em **Analisar**.
+6. Confira a **prévia**: quantos arquivos são novos, quantos são duplicados (serão pulados) e a árvore **Para onde vão**, com as pastas que serão criadas.
+7. Clique em **Importar N arquivos**. Ou em **Descartar**, se mudou de ideia.
 
 ![Prévia da importação com os totais e as pastas de destino](img/importar-previa.png)
 
-Durante a cópia, cada arquivo é conferido antes de entrar na biblioteca. Você pode clicar em **Parar** e depois em **Continuar**, mesmo que o PC tenha desligado no meio. No fim aparece **Importação concluída**, com os botões **Importar mais**, **Ver na biblioteca** e **Revisar as fotos**.
+Durante a cópia, cada arquivo é conferido. Você pode clicar em **Parar** e depois em **Continuar**, mesmo que o PC tenha desligado no meio. No fim aparece **Importação concluída**, com os botões **Importar mais**, **Abrir a Entrada** (ou **Ver na biblioteca**, nas que foram direto) e **Revisar as fotos**.
 
 > **Celular ligado pelo cabo:** o Windows não dá uma letra de unidade ao celular, por isso ele não aparece na lista. Use **Enviar fotos** no próprio celular (veja Celular › Enviar fotos pelo celular) ou copie antes as fotos para uma pasta do PC pelo Windows Explorer e importe essa pasta.
 
@@ -77,6 +78,8 @@ Durante a cópia, cada arquivo é conferido antes de entrar na biblioteca. Você
 
 A revisão mostra em tela cheia, uma por vez, só as fotos e vídeos que entraram naquela importação, na ordem em que foram tirados. Serve também para o que veio do celular.
 
+> Esta parte vale para as fotos que foram **direto para a biblioteca**. Nas que esperam na Entrada, a tela e as teclas são as mesmas, mas **Fica** aprova a foto: veja Entrada › Revisar em tela cheia.
+
 1. No fim da importação (ou do envio pelo celular), clique em **Revisar as fotos**. Se você saiu dali, use o aviso da **Biblioteca**, que aparece por três dias para a última importação.
 2. Decida cada foto pelos botões ou pelo teclado:
    - **Fica** (**→**): a foto continua na biblioteca e passa para a próxima.
@@ -85,8 +88,6 @@ A revisão mostra em tela cheia, uma por vez, só as fotos e vídeos que entrara
    - **Desfazer** (**Z**): desfaz o último passo, inclusive a ida para a lixeira.
    - **Voltar** (**←**): volta uma foto.
 3. Para parar, clique em **Sair** (**Esc**). O aviso na Biblioteca mostra quantas faltam, e **Continuar** abre no mesmo ponto.
-
-![Revisão das fotos importadas](img/revisar.png)
 
 - Quando a foto faz parte de um grupo de parecidas, as outras aparecem embaixo dela, com a sugerida em verde. Clique numa para ir até ela. Logo depois de importar, os grupos podem demorar um pouco a aparecer.
 - No fim aparece quantas ficaram, quantas são favoritas e quantas foram para a lixeira. De lá elas ainda podem ser restauradas.
@@ -101,7 +102,7 @@ Se o cartão, a pasta ou o Takeout tem fotos que você já apagou da biblioteca,
 
 Se um envio do celular chegou ao PC, mas não entrou na biblioteca, a tela **Importar** do PC mostra o quadro **Fotos recebidas que não entraram**, com a data, a quantidade e o tamanho de cada envio.
 
-- **Importar agora** traz as fotos para a biblioteca, com as tags e o álbum do envio. As que já estão lá são puladas.
+- **Importar agora** traz as fotos para a Entrada (ou direto para a biblioteca, se foi essa a escolha no envio), com as tags e o álbum do envio. As que já estão lá são puladas.
 - **Descartar…** apaga essas fotos do PC de vez, sem passar pela lixeira. Só aparece para o administrador.
 
 Envios que pararam no meio não aparecem aqui: os pedaços incompletos são apagados depois de 7 dias sem atividade. As fotos originais continuam no celular.
@@ -115,6 +116,8 @@ O Google Takeout é a cópia das suas fotos que o Google Fotos deixa baixar em a
 3. Aparece o aviso **Google Takeout detectado**, com o número de zips e o espaço livre necessário durante a análise.
 4. Clique em **Analisar**. O quadro **Dados do Google Takeout** mostra o que vem do Google: datas, locais, descrições, favoritas (vão para o álbum "Favoritas"), álbuns a criar e nomes de pessoas.
 5. Clique em **Importar N arquivos**.
+
+Como o Takeout costuma trazer milhares de fotos já organizadas, a opção **Direto para a biblioteca** vem marcada. Desmarque se quiser que elas passem pela Entrada.
 
 Os dados do Google só preenchem o que a foto não tem. Os nomes de pessoas do Google viram sugestões em **Pessoas**; nada é atribuído sem a sua confirmação. Fotos que estavam na lixeira do Google ficam de fora.
 
@@ -139,6 +142,61 @@ Depois de importar, o SmartPhoto trabalha sozinho nesta ordem: miniaturas, prév
 - Se aparecer "N com erro", clique em **Tentar de novo**. O caso mais comum é uma foto HEIC sem a extensão do Windows.
 
 A análise de rostos é a etapa mais demorada: numa biblioteca grande pode levar horas. Você pode usar o SmartPhoto normalmente enquanto isso.
+
+## Entrada
+
+A **Entrada** guarda o que chegou e ainda não foi para a biblioteca. Enquanto uma foto está lá, ela não aparece na Biblioteca, na busca, nos álbuns, nos locais nem em Pessoas. Nada sai da Entrada sozinho, e não há prazo.
+
+![Entrada com as fotos do celular e de uma pasta](img/entrada.png)
+
+As fotos ficam agrupadas por chegada: as do celular, as de um cartão, as de uma pasta. Em cima, os filtros **Todas**, **Parecidas** e **Vídeos**. O menu mostra quantas estão esperando.
+
+> Quem tem o papel **Só ver** não enxerga a Entrada.
+
+### Aprovar e excluir
+
+- **Aprovar** leva a foto para a biblioteca, na pasta que a regra pede (Ano / Mês / Dia / Álbum).
+- **Excluir** manda para a lixeira. A foto excluída não volta numa próxima importação.
+
+1. Selecione as fotos pelo círculo do canto (**Shift + clique** seleciona o intervalo).
+2. Na barra de baixo, clique em **Aprovar** ou em **Excluir**.
+
+Para aprovar de uma vez tudo o que chegou junto, use **Aprovar todas** ao lado do título do grupo. As parecidas que você ainda não resolveu vão junto. No filtro **Vídeos**, o botão aprova só os vídeos.
+
+Depois de aprovar ou excluir, o aviso tem **Desfazer** por alguns segundos. Mais tarde, uma foto excluída ainda pode ser restaurada na **Lixeira** (ela volta para a Entrada); uma aprovada não volta para a Entrada.
+
+Clique numa foto para vê-la grande, com as informações e o botão **Aprovar**.
+
+### Organizar antes de aprovar
+
+Com fotos selecionadas, a barra também tem **Favoritar**, **Adicionar tags**, **Adicionar ao álbum** e **Editar informações** (data, descrição e local). Vale a pena escolher o álbum aqui: ao aprovar, a foto já entra na pasta dele.
+
+Rostos e animais só são analisados depois de aprovar, para não gastar tempo com o que será excluído.
+
+### Revisar em tela cheia
+
+Clique em **Revisar**, ao lado do título de um grupo, para decidir uma foto por vez:
+
+- **Fica** (**→**): aprova na hora e passa para a próxima.
+- **Lixeira** (**X** ou **Delete**): exclui e passa para a próxima.
+- **Favorita** (**F**), **Desfazer** (**Z**) e **Voltar** (**←**).
+- **Sair** (**Esc**): as que você ainda não viu continuam na Entrada.
+
+![Revisão das fotos da Entrada](img/revisar.png)
+
+Quando a foto faz parte de um grupo de parecidas, as outras aparecem embaixo dela, com a sugerida em verde. No fim aparece quantas foram para a biblioteca, quantas são favoritas e quantas foram para a lixeira.
+
+### Parecidas na Entrada
+
+O filtro **Parecidas** junta as fotos quase iguais, como na tela Duplicadas, e compara também com as que já estão na biblioteca. Nas miniaturas aparece:
+
+- **Sugerida**: a melhor de um grupo;
+- **Parecida**: há outras parecidas na Entrada;
+- **Já há parecida**: a biblioteca já tem uma foto parecida.
+
+![Parecidas da Entrada, com a sugerida](img/entrada-parecidas.png)
+
+Escolha as que ficam: as outras vão para a lixeira, e as escolhidas continuam na Entrada até você aprovar. As da biblioteca aparecem só para comparar e não são apagadas. Logo depois de importar muitas fotos, os grupos aparecem aos poucos.
 
 ## Biblioteca e busca
 
@@ -218,7 +276,7 @@ No celular, os filtros ficam no botão **Filtros**.
 
 - Grade de fotos: **Enter** abre, **Espaço** seleciona, **Shift+Espaço** seleciona o intervalo, **Esc** limpa a seleção.
 - Foto aberta: **←** e **→** passam as fotos, **F** marca como favorita, **Esc** fecha.
-- Revisão da importação: **→** fica, **←** volta, **X** ou **Delete** manda para a lixeira, **F** favorita, **Z** desfaz, **Esc** sai.
+- Revisão: **→** fica (na Entrada, aprova), **←** volta, **X** ou **Delete** manda para a lixeira, **F** favorita, **Z** desfaz, **Esc** sai.
 - Editor: **Ctrl+Z** desfaz, **Ctrl+Y** refaz, **Esc** cancela.
 
 ## Pessoas
@@ -375,6 +433,8 @@ As fotos importadas são copiadas para a pasta da biblioteca seguindo a **regra 
 `2025/11 - Novembro/14/Férias/IMG_0001.HEIC`
 
 Sem álbum, a pasta do álbum não é criada. As tags não criam pastas.
+
+As fotos que esperam na Entrada ficam na pasta `Entrada` da biblioteca, numa subpasta por chegada, e só vão para a pasta da regra quando você aprova.
 
 ### Mudar a regra de pastas
 
@@ -541,7 +601,7 @@ O administrador pode criar usuários para a família em **Configurações › Us
 
 - **Administrador**: tudo, inclusive usuários, acesso, pastas, biblioteca e atualizações.
 - **Padrão**: ver, importar, enviar pelo celular, editar, dar nomes, álbuns, tags e mover para a lixeira.
-- **Só ver**: olhar, buscar, compartilhar e baixar. Não vê as pastas do disco do PC.
+- **Só ver**: olhar, buscar, compartilhar e baixar. Não vê a Entrada nem as pastas do disco do PC.
 
 ![Lista de usuários](img/usuarios.png)
 
@@ -607,7 +667,7 @@ O endereço do celular termina em **:8761** e começa com **https://** (por exem
 
 ### Instalar como app no celular
 
-O SmartPhoto se instala no celular como um app, pelo próprio navegador (não é preciso loja nem APK). Instalado, ele abre em tela cheia, sem a barra do navegador, com ícone na tela inicial.
+O SmartPhoto se instala no celular como um app, pelo próprio navegador (não é preciso loja nem APK). Instalado, ele abre em tela cheia, sem a barra do navegador, com ícone na tela inicial. O convite aparece só no celular e no tablet.
 
 1. Abra o SmartPhoto no celular e entre com o seu usuário e senha.
 2. Na **Biblioteca**, toque em **Instalar** no aviso **Instale o SmartPhoto** (ou em **Instalar o app**, no menu ☰).
@@ -630,9 +690,9 @@ No app instalado:
 
 1. No celular, toque em **Enviar** (no topo) ou em **Enviar fotos** (no menu).
 2. Toque em **Escolher fotos e vídeos** e escolha os arquivos.
-3. Se quiser, preencha **Tags (opcional)** e **Álbum (opcional)**.
+3. Se quiser, preencha **Tags (opcional)** e **Álbum (opcional)**. Marque **Direto para a biblioteca** se não quiser passar pela Entrada.
 4. Toque em **Enviar N arquivos** e mantenha a tela aberta.
-5. Quando o envio termina, a importação começa sozinha no PC. Depois aparece **Fotos na biblioteca**, com o botão **Revisar as fotos** (veja Importar fotos › Revisar as fotos importadas).
+5. Quando o envio termina, a importação começa sozinha no PC. Depois aparece **Fotos na Entrada**, com os botões **Revisar as fotos** (veja Entrada › Revisar em tela cheia) e **Liberar espaço no celular**.
 
 Se outra importação estiver rodando no PC, aparece **As fotos já estão no PC**: elas esperam na fila e entram sozinhas quando a outra terminar, mesmo que o SmartPhoto reinicie. Pode fechar a tela.
 
@@ -641,6 +701,24 @@ Se o Wi-Fi cair, o envio continua de onde parou. Fotos que já estão na bibliot
 Fotos que você já apagou da biblioteca ficam de fora: no fim do envio aparece quantas são, com o botão **Trazer mesmo assim**.
 
 > Dica: no iPhone, as fotos HEIC podem chegar convertidas em JPEG. Para manter os originais, toque em **Opções** na tela de escolha das fotos e marque **Atual** em vez de **Mais compatível**.
+
+### Liberar espaço no celular
+
+A tela **Liberar espaço**, no menu do celular, mostra as fotos e os vídeos que aquele celular enviou e que já estão guardados no PC, por dia, com miniatura e nome. Cada um foi conferido no PC; se a cópia em outro disco está ligada, ele só aparece depois de copiado também para lá.
+
+![Liberar espaço, no celular](img/liberar.png)
+
+O navegador não deixa um site apagar fotos da galeria. Por isso, quem apaga é você:
+
+1. Abra a galeria do celular e apague as fotos que estão na lista.
+2. Volte ao SmartPhoto e toque em **Já apaguei** no dia, ou em **Já apaguei todas**. Elas saem da lista; no PC nada muda.
+
+- **Não apague ainda** mostra as que ainda não estão seguras no PC, com o motivo.
+- **Excluídas no PC** mostra as que alguém mandou para a lixeira ou apagou no PC. A do celular pode ser a única cópia.
+
+> **Atenção:** apague só o que está na lista. As fotos que você não enviou não estão no PC. E, se apagar pelo app Google Fotos ou pelo Fotos do iCloud com o backup ligado, a foto sai também da nuvem.
+
+> A lista só tem fotos enviadas a partir da versão 2.4.0. Ela é ligada ao navegador do celular: se você limpar os dados do navegador, ou trocar de navegador, ela recomeça vazia. No iPhone, a foto pode ter chegado como uma cópia em JPEG, sem o vídeo da Live Photo: confira antes de apagar as que você quer com movimento.
 
 ### Conectar outro computador
 
@@ -776,6 +854,7 @@ No aviso das tarefas, no topo, passe o mouse e clique em **Tentar de novo**. Se 
 ### Onde fica cada coisa
 
 - **Suas fotos**: na pasta da biblioteca que você escolheu, organizadas pela regra de pastas. Fotos de pastas adotadas ficam onde sempre estiveram.
+- **Fotos esperando na Entrada**: na pasta `Entrada`, dentro da pasta da biblioteca. Elas também vão para a cópia em outro disco.
 - **Banco, miniaturas e rostos**: na subpasta oculta `.smartphoto`, dentro da pasta da biblioteca. A lixeira do SmartPhoto também fica lá.
 - **Tags, álbuns, pessoas, animais e correções**: também em arquivos `.xmp` ao lado de cada foto, para outros programas lerem.
 - **Configurações do app**: na pasta `dados`, dentro da pasta do SmartPhoto (junto com os registros de erro, em `dados\logs`).
