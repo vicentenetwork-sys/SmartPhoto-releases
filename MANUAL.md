@@ -67,11 +67,31 @@ As fotos que você importar serão copiadas para essa pasta e organizadas em sub
 
 ![Prévia da importação com os totais e as pastas de destino](img/importar-previa.png)
 
-Durante a cópia, cada arquivo é conferido antes de entrar na biblioteca. Você pode clicar em **Parar** e depois em **Continuar**, mesmo que o PC tenha desligado no meio. No fim aparece **Importação concluída**, com os botões **Importar mais** e **Ver na biblioteca**.
+Durante a cópia, cada arquivo é conferido antes de entrar na biblioteca. Você pode clicar em **Parar** e depois em **Continuar**, mesmo que o PC tenha desligado no meio. No fim aparece **Importação concluída**, com os botões **Importar mais**, **Ver na biblioteca** e **Revisar as fotos**.
 
 > **Celular ligado pelo cabo:** o Windows não dá uma letra de unidade ao celular, por isso ele não aparece na lista. Use **Enviar fotos** no próprio celular (veja Celular › Enviar fotos pelo celular) ou copie antes as fotos para uma pasta do PC pelo Windows Explorer e importe essa pasta.
 
 > Os originais nunca são alterados: o SmartPhoto só copia. Fotos que já estão na biblioteca são reconhecidas pelo conteúdo e puladas, mesmo com outro nome.
+
+### Revisar as fotos importadas
+
+A revisão mostra em tela cheia, uma por vez, só as fotos e vídeos que entraram naquela importação, na ordem em que foram tirados. Serve também para o que veio do celular.
+
+1. No fim da importação (ou do envio pelo celular), clique em **Revisar as fotos**. Se você saiu dali, use o aviso da **Biblioteca**, que aparece por três dias para a última importação.
+2. Decida cada foto pelos botões ou pelo teclado:
+   - **Fica** (**→**): a foto continua na biblioteca e passa para a próxima.
+   - **Lixeira** (**X** ou **Delete**): vai para a lixeira na hora, sem perguntar, e passa para a próxima.
+   - **Favorita** (**F**): marca o coração.
+   - **Desfazer** (**Z**): desfaz o último passo, inclusive a ida para a lixeira.
+   - **Voltar** (**←**): volta uma foto.
+3. Para parar, clique em **Sair** (**Esc**). O aviso na Biblioteca mostra quantas faltam, e **Continuar** abre no mesmo ponto.
+
+![Revisão das fotos importadas](img/revisar.png)
+
+- Quando a foto faz parte de um grupo de parecidas, as outras aparecem embaixo dela, com a sugerida em verde. Clique numa para ir até ela. Logo depois de importar, os grupos podem demorar um pouco a aparecer.
+- No fim aparece quantas ficaram, quantas são favoritas e quantas foram para a lixeira. De lá elas ainda podem ser restauradas.
+- O X do aviso faz ele não aparecer mais para aquela importação.
+- Usuários **Só ver** não revisam.
 
 ### Fotos que você já apagou
 
@@ -112,7 +132,7 @@ As fotos adotadas aparecem na biblioteca, na busca, em Pessoas e nos álbuns. Ta
 
 ### Acompanhar as tarefas em segundo plano
 
-Depois de importar, o SmartPhoto trabalha sozinho nesta ordem: miniaturas, prévias (HEIC), cidades, rostos e, por último, os arquivos `.xmp`. O aviso no topo mostra a etapa que está rodando e quantas fotos faltam nela, por exemplo "Analisando rostos · 12.350".
+Depois de importar, o SmartPhoto trabalha sozinho nesta ordem: miniaturas, prévias (HEIC), cidades, rostos, animais, os arquivos `.xmp` e, por último, as fotos parecidas. O aviso no topo mostra a etapa que está rodando e quantas fotos faltam nela, por exemplo "Analisando rostos · 12.350".
 
 - Passe o mouse (ou toque) no aviso para ver todas as etapas e o **Total na fila**.
 - **Pausar** e **Retomar** ficam nesse cartão (só no PC).
@@ -136,6 +156,7 @@ Clique numa foto para abri-la em tela cheia. À direita fica o painel de informa
 
 - **←** e **→** (ou deslizar para os lados no celular) passam para a anterior e a próxima.
 - **Esc** fecha.
+- O **coração** (ou a tecla **F**) marca a foto como favorita.
 - **Rostos** mostra os rostos encontrados; clique num rosto para dizer quem é.
 - **Live** toca o vídeo curto de uma Live Photo.
 - **Abrir original** abre o arquivo original numa aba nova (em HEIC, **Baixar original**).
@@ -145,10 +166,22 @@ Clique numa foto para abri-la em tela cheia. À direita fica o painel de informa
 
 1. Passe o mouse numa foto e clique no círculo do canto de cima, à esquerda. No celular, o círculo fica sempre visível.
 2. Com uma foto selecionada, clicar em outras fotos também seleciona. **Shift + clique** seleciona tudo entre a última foto marcada e a clicada.
-3. A barra embaixo mostra quantas fotos estão selecionadas e as ações: **Compartilhar**, **Baixar .zip**, **Adicionar tags**, **Remover tags**, **Adicionar ao álbum**, **Editar informações**, **Trazer para a biblioteca** (só para fotos de pastas adotadas) e **Mover para a lixeira**.
+3. A barra embaixo mostra quantas fotos estão selecionadas e as ações: **Favoritar**, **Compartilhar**, **Baixar .zip**, **Adicionar tags**, **Remover tags**, **Adicionar ao álbum**, **Editar informações**, **Trazer para a biblioteca** (só para fotos de pastas adotadas) e **Mover para a lixeira**.
 4. O X da barra (ou **Esc**) limpa a seleção.
 
 ![Fotos selecionadas com a barra de ações embaixo](img/selecao.png)
+
+### Favoritas
+
+Marque com o coração as fotos de que você mais gosta:
+
+- na foto aberta, clique no coração do canto de cima ou tecle **F**;
+- na grade, passe o mouse na foto e clique no coração do canto de cima, à direita (no celular, marque com a foto aberta ou pela seleção);
+- em várias de uma vez, selecione e use **Favoritar**. Se todas já são favoritas, o botão vira **Tirar das favoritas**.
+
+Para ver só elas, marque **Só favoritas** na tela **Busca** ou abra o álbum **Favoritas**, o primeiro da tela **Álbuns**.
+
+As favoritas são da casa: todos os usuários veem os mesmos corações, e quem tem o papel **Só ver** não muda. As favoritas do Google Fotos já chegam marcadas. O coração não muda a foto de pasta.
 
 ### Compartilhar e baixar várias
 
@@ -174,7 +207,7 @@ Na tela **Busca**, os filtros refinam o resultado:
 - **Tag**, **Álbum**, **Lugar**, **Câmera** e **Pessoa**.
 - **De** e **Até**, para um período.
 - **Tipo**: Tudo, Fotos ou Vídeos.
-- **Sem local**, **Sem pessoas** e **Data estimada** (fotos cuja data veio do nome ou da data do arquivo, e não da câmera).
+- **Só favoritas**, **Sem local**, **Sem pessoas** e **Data estimada** (fotos cuja data veio do nome ou da data do arquivo, e não da câmera).
 - **Limpar filtros** tira os filtros e mantém o texto buscado.
 
 ![Busca com filtros](img/busca.png)
@@ -184,7 +217,8 @@ No celular, os filtros ficam no botão **Filtros**.
 ### Atalhos de teclado
 
 - Grade de fotos: **Enter** abre, **Espaço** seleciona, **Shift+Espaço** seleciona o intervalo, **Esc** limpa a seleção.
-- Foto aberta: **←** e **→** passam as fotos, **Esc** fecha.
+- Foto aberta: **←** e **→** passam as fotos, **F** marca como favorita, **Esc** fecha.
+- Revisão da importação: **→** fica, **←** volta, **X** ou **Delete** manda para a lixeira, **F** favorita, **Z** desfaz, **Esc** sai.
 - Editor: **Ctrl+Z** desfaz, **Ctrl+Y** refaz, **Esc** cancela.
 
 ## Pessoas
@@ -320,7 +354,7 @@ Tags são palavras que marcam fotos para a busca, como "Praia" ou "Aniversário"
 - **Novo álbum**: na tela **Álbuns**.
 - **Pôr fotos num álbum**: selecione as fotos e use **Adicionar ao álbum** (dá para digitar o nome de um álbum novo), ou use o campo **Adicionar a um álbum** no painel da foto.
 - **Tirar fotos de um álbum**: abra o álbum, selecione e use **Tirar do álbum**.
-- No menu **…** de cada álbum há **Renomear** e **Apagar álbum** (as fotos continuam na biblioteca).
+- No menu **…** de cada álbum há **Renomear** e **Apagar álbum** (as fotos continuam na biblioteca). O álbum **Favoritas** guarda as fotos com o coração e não pode ser renomeado nem apagado.
 
 ![Tela Álbuns](img/albuns.png)
 
@@ -429,7 +463,26 @@ O arquivo original não é alterado: as informações vão para o banco do Smart
 
 ### Duplicadas
 
-A importação já pula fotos repetidas. A tela **Duplicadas** mostra cópias que entraram por outros caminhos, por exemplo fotos idênticas em duas pastas adotadas. Clique numa cópia para abri-la e, se quiser, **Mover para a lixeira**.
+A importação já pula fotos repetidas. Na tela **Duplicadas**, a aba **Iguais** mostra cópias idênticas que entraram por outros caminhos, por exemplo fotos idênticas em duas pastas adotadas. Clique numa cópia para abri-la e, se quiser, **Mover para a lixeira**.
+
+### Fotos parecidas
+
+A aba **Parecidas** junta fotos quase iguais para você escolher quais ficam:
+
+- **rajadas**: fotos da mesma cena, tiradas com até 10 segundos entre uma e outra;
+- **a mesma imagem** em outro tamanho ou regravada, como a original e a que voltou pelo WhatsApp.
+
+![Aba Parecidas com os grupos e a foto sugerida](img/parecidas.png)
+
+Em cada grupo, uma foto vem marcada como **Sugerida**: a mais nítida ou, se a diferença for pequena, a maior. Uma favorita é sempre a sugerida e nunca sai. Clique numa foto para vê-la grande e depois escolha:
+
+- **Ficar com a sugerida**: as outras vão para a lixeira.
+- **Escolher outras…**: marque as que ficam e confirme.
+- **Ficar com todas**: ninguém sai, e o grupo não aparece mais.
+
+Depois de cada escolha há **Desfazer** no aviso, por alguns segundos. Nada vai para a lixeira sem você clicar.
+
+> A comparação é feita no seu PC, sem internet. As fotos que já estavam na biblioteca são analisadas uma vez, em segundo plano, depois das outras tarefas; numa biblioteca grande isso pode levar horas. A sugestão só mede nitidez e tamanho: não percebe olhos fechados nem sorrisos. Vídeos, fotos giradas e cortes grandes ficam de fora.
 
 ### Mover para a lixeira e restaurar
 
@@ -579,7 +632,7 @@ No app instalado:
 2. Toque em **Escolher fotos e vídeos** e escolha os arquivos.
 3. Se quiser, preencha **Tags (opcional)** e **Álbum (opcional)**.
 4. Toque em **Enviar N arquivos** e mantenha a tela aberta.
-5. Quando o envio termina, a importação começa sozinha no PC. Depois aparece **Fotos na biblioteca**.
+5. Quando o envio termina, a importação começa sozinha no PC. Depois aparece **Fotos na biblioteca**, com o botão **Revisar as fotos** (veja Importar fotos › Revisar as fotos importadas).
 
 Se outra importação estiver rodando no PC, aparece **As fotos já estão no PC**: elas esperam na fila e entram sozinhas quando a outra terminar, mesmo que o SmartPhoto reinicie. Pode fechar a tela.
 
