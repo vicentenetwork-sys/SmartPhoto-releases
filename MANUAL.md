@@ -345,6 +345,32 @@ Os rostos que entraram sozinhos ficam marcados até você conferir. O cartão da
 
 Se você subir a porcentagem, os rostos automáticos ainda não conferidos que ficaram abaixo do valor novo voltam a ser sugestão. Desligar a confirmação automática não tira os rostos que já entraram.
 
+### Escolher a ordem das pessoas
+
+O botão ao lado do título **Pessoas** mostra a ordem atual e abre as opções:
+
+- **Mais fotos**: de quem tem mais fotos para quem tem menos.
+- **Nome, de A a Z** e **Nome, de Z a A**.
+- **Manual (arrastar)**: você põe cada um onde quiser. No PC, arraste o rosto com o mouse. No celular, segure o rosto e arraste. Pelo teclado, **Espaço** pega e solta, e as setas movem.
+
+A ordem manual salva sozinha e não se perde se você passar para outra opção e voltar. Uma pessoa nova, ou que deixou de ser oculta, entra no fim. Com um grupo aberto, arrastar troca de lugar só quem está na tela.
+
+### Organizar as pessoas em grupos
+
+Crie grupos como Família, Amigos e Trabalho para ver só algumas pessoas de cada vez. A mesma pessoa pode estar em vários.
+
+1. Em **Pessoas**, clique em **Selecionar** e marque quem vai para o grupo.
+2. Clique em **Pôr no grupo** e escolha o grupo, ou **Novo grupo…** para criar um.
+3. Os grupos aparecem como botões no alto, com a quantidade. Clique num deles para ver só aquelas pessoas; **Sem grupo** mostra quem falta organizar.
+
+![Pessoas, com grupos e ordem manual](img/pessoas.png)
+
+- Para tirar alguém, abra o grupo, clique em **Selecionar**, marque e use **Tirar deste grupo**.
+- Com o grupo aberto, o botão **⋮** serve para renomear ou apagar. Apagar o grupo não apaga as pessoas nem as fotos.
+- Na página de cada pessoa, o botão **Grupos** marca e desmarca os grupos dela.
+
+A ordem e os grupos são da casa: aparecem iguais no PC e no celular, para todos os usuários. Quem tem o papel **Só ver** não muda. São diferentes dos grupos de **Quem é?**, que juntam rostos parecidos ainda sem nome.
+
 ### Trocar a foto da pessoa
 
 1. Em **Pessoas**, clique no cartão da pessoa.
@@ -388,6 +414,10 @@ No topo da tela **Animais** ficam as espécies encontradas, com o número de fot
 Para animais de outras pessoas, de rua ou desenhados, use **Não conheço (ignorar)**. Um animal e uma pessoa podem ter o mesmo nome, mas dois animais de espécies diferentes não.
 
 Numa foto aberta, o botão **Animais** (ou **Rostos e animais**, quando a foto tem os dois) mostra as caixas dos animais. Clique no animal para dar o nome, como num rosto.
+
+### Ordem e grupos de animais
+
+Funcionam como em Pessoas (veja Pessoas › Escolher a ordem das pessoas e Organizar as pessoas em grupos): o botão de ordem fica ao lado de **Com nome**, e os grupos aparecem logo abaixo. A ordem e os grupos dos animais são separados dos das pessoas, e dá para combinar uma espécie com um grupo.
 
 ### Sugestões, renomear, juntar e apagar animais
 
@@ -694,7 +724,7 @@ No app instalado:
 2. Toque em **Escolher fotos e vídeos** e escolha os arquivos.
 3. Se quiser, preencha **Tags (opcional)** e **Álbum (opcional)**. Marque **Direto para a biblioteca** se não quiser passar pela Entrada.
 4. Toque em **Enviar N arquivos** e mantenha a tela aberta.
-5. Quando o envio termina, a importação começa sozinha no PC. Depois aparece **Fotos na Entrada**, com os botões **Revisar as fotos** (veja Entrada › Revisar em tela cheia) e **Liberar espaço no celular**.
+5. Quando o envio termina, a importação começa sozinha no PC. Depois aparece **Fotos na Entrada**, com o botão **Revisar as fotos** (veja Entrada › Revisar em tela cheia).
 
 Se outra importação estiver rodando no PC, aparece **As fotos já estão no PC**: elas esperam na fila e entram sozinhas quando a outra terminar, mesmo que o SmartPhoto reinicie. Pode fechar a tela.
 

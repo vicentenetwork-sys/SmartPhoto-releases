@@ -35,8 +35,8 @@ Passo a passo de todas as funções: **[Manual de uso](MANUAL.md)** (o mesmo tex
 | Lugares | Nome da cidade a partir do GPS da foto, sem internet. |
 | Editar informações | Corrija data e hora, descrição e local de uma foto ou de várias de uma vez (deslocar as datas mantém a ordem); a foto vai para a pasta do dia certo. |
 | Editor de foto | Brilho, contraste, realces, sombras, saturação, temperatura, nitidez, automático, corte, giro e endireitar. Salva uma cópia "(editada).jpg" e guarda a original; dá para voltar. |
-| Pessoas | Reconhecimento facial no próprio PC: agrupa rostos, você dá o nome e confirma as sugestões, ou deixa confirmar sozinho acima da semelhança que escolher (e confere depois). |
-| Animais | Encontra cães, gatos e outros animais nas fotos, junta os parecidos de cada espécie para você dar um nome e busca por espécie ("cachorro", "gato"), tudo no próprio PC. |
+| Pessoas | Reconhecimento facial no próprio PC: agrupa rostos, você dá o nome e confirma as sugestões, ou deixa confirmar sozinho acima da semelhança que escolher (e confere depois). Ordem por fotos, por nome ou arrastando, e grupos como Família e Trabalho. |
+| Animais | Encontra cães, gatos e outros animais nas fotos, junta os parecidos de cada espécie para você dar um nome e busca por espécie ("cachorro", "gato"), tudo no próprio PC. Com a mesma ordem e os mesmos grupos de Pessoas. |
 | iPhone e vídeos | HEIC, HEVC, Live Photos e vídeos com miniatura (pelos codecs do Windows). |
 | Outros programas | Tags, álbuns, cidade e pessoas também num arquivo `.xmp` ao lado de cada foto. |
 | Segurança | Usuário e senha em todo lugar, autenticador de dois fatores (2FA), desbloqueio com a digital, vários usuários com papéis (administrador, padrão, só ver) e sessões que você encerra de longe. |
