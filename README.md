@@ -4,12 +4,12 @@
   <a href="https://github.com/vicentenetwork-sys/SmartPhoto-releases/releases/latest"><img alt="Última versão" src="https://img.shields.io/github/v/release/vicentenetwork-sys/SmartPhoto-releases?label=vers%C3%A3o&color=185FA5"></a>
   <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0c447c">
   <img alt="Gratuito" src="https://img.shields.io/badge/uso-gratuito-3b6d11">
-  <img alt="Sem nuvem" src="https://img.shields.io/badge/fotos-no%20seu%20PC-5f5e5a">
+  <img alt="Fotos no seu PC" src="https://img.shields.io/badge/fotos-no%20seu%20PC-5f5e5a">
 </p>
 
 # SmartPhoto
 
-Gestor de fotos que roda no seu PC: importa e **organiza as fotos em pastas automaticamente**, encontra fotos por data, lugar, câmera, tags e pessoas, e **reconhece rostos**, tudo sem nuvem e sem internet. Você usa pelo navegador do PC e do celular, em casa ou de fora, com usuário e senha.
+Gestor de fotos que roda no seu PC: importa e **organiza as fotos em pastas automaticamente**, encontra fotos por data, lugar, câmera, tags e pessoas, e **reconhece rostos**, tudo no seu PC e sem internet. Você usa pelo navegador do PC e do celular, em casa ou de fora, com usuário e senha.
 
 ## Baixar
 
@@ -42,6 +42,7 @@ Passo a passo de todas as funções: **[Manual de uso](MANUAL.md)** (o mesmo tex
 | Segurança | Usuário e senha em todo lugar, autenticador de dois fatores (2FA), desbloqueio com a digital, vários usuários com papéis (administrador, padrão, só ver) e sessões que você encerra de longe. |
 | Celular e fora de casa | Acesso seguro (HTTPS) pela rede de casa e, com DDNS, de fora de casa (2FA obrigatório), na porta que você escolher (certificado do SmartPhoto) ou na 443 com Let's Encrypt automático. Instale como app, envie fotos do celular e veja quais já pode apagar dele. |
 | Cópias de segurança | Cópia conferida das fotos em outro disco, sozinha ao conectar o HD externo, e cópia diária do banco com **Restaurar**. O que você apaga fica mais 90 dias na cópia. |
+| Cópia na nuvem | Opcional: uma cópia criptografada na pasta do seu OneDrive, só com o que mudou, quando você clicar. Depois de enviada, não ocupa o disco. Num PC novo, a biblioteca volta inteira com a chave de recuperação. |
 | Compartilhar | Mande várias fotos pelos apps do celular ou baixe um .zip, em JPEG sem o local e sem os dados da câmera, ou no original. |
 | Atualização | Avisa quando há versão nova e atualiza com um clique, conferindo a assinatura. |
 | Serviço do Windows | Opcional: fica ligado mesmo sem ninguém entrar no PC, para o celular acessar a qualquer hora. |

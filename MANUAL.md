@@ -1,8 +1,8 @@
 # Manual do SmartPhoto
 
-O SmartPhoto organiza as suas fotos e vídeos no seu próprio PC: importa de cartões, celulares e pastas, separa tudo em pastas por data, encontra fotos por lugar, câmera, tags e pessoas, reconhece rostos e encontra cães, gatos e outros animais. Nada vai para a nuvem e não precisa de internet. Você usa pelo navegador do PC e também pelo celular, em casa ou de fora, sempre com usuário e senha.
+O SmartPhoto organiza as suas fotos e vídeos no seu próprio PC: importa de cartões, celulares e pastas, separa tudo em pastas por data, encontra fotos por lugar, câmera, tags e pessoas, reconhece rostos e encontra cães, gatos e outros animais. As fotos ficam no seu PC e não precisa de internet: só vão para a nuvem se você ligar a cópia no OneDrive, e vão criptografadas. Você usa pelo navegador do PC e também pelo celular, em casa ou de fora, sempre com usuário e senha.
 
-Este manual vale para a versão 2.4.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
+Este manual vale para a versão 2.6.0. Dentro do app, ele fica em **Ajuda**, no menu da esquerda, e o botão **?** ao lado do título de cada tela abre a parte certa.
 
 ## Primeiros passos
 
@@ -815,7 +815,7 @@ As cópias ficam em **Configurações › Cópias**, só no PC e para o administ
 2. Em **Cópia em outro disco**, clique em **Escolher o disco…**, abra a unidade e clique em **Copiar para cá**. A cópia fica na pasta `SmartPhoto-copia`; o resto do disco não é mexido.
 3. A primeira cópia começa na hora e pode levar horas. Você pode continuar usando o SmartPhoto, ou clicar em **Parar**: ela continua de onde parou.
 
-![Cópia em outro disco e cópias do banco](img/copias.png)
+![Cópia em outro disco, cópia na nuvem e cópias do banco](img/copias.png)
 
 Depois disso, só o que mudou é copiado:
 
@@ -825,7 +825,7 @@ Depois disso, só o que mudou é copiado:
 - **Incluir usuários e configurações** leva também as chaves de acesso. Marque só se o disco ficar guardado com você.
 - **Avisar na Biblioteca depois de** 14 dias sem cópia: mude o número se quiser.
 
-A cópia não pode ficar no mesmo disco da biblioteca, numa pasta de rede nem no OneDrive.
+A cópia não pode ficar no mesmo disco da biblioteca, numa pasta de rede nem na pasta do OneDrive. Para uma cópia no OneDrive, use a cópia na nuvem, abaixo.
 
 > **O que você apaga:** quando uma foto sai da biblioteca de vez, ela vai para a pasta `Apagadas` da cópia e fica lá por 90 dias. Dá para pegá-la de volta pelo Windows Explorer.
 
@@ -840,6 +840,68 @@ A cópia não pode ficar no mesmo disco da biblioteca, numa pasta de rede nem no
 3. No SmartPhoto, escolha essa pasta como biblioteca. Ele confere as fotos e refaz as miniaturas.
 
 As pastas adotadas estão em `SmartPhoto-copia\Adotadas`: copie-as para o disco interno e adote-as de novo.
+
+### Copiar as fotos para a nuvem
+
+Além da cópia em outro disco, o SmartPhoto pode manter uma cópia no seu **OneDrive**. Ela protege contra o que atinge a casa toda, como roubo ou incêndio. Vem desligada, e nada é copiado enquanto você não ligar.
+
+O envio é feito pelo programa do OneDrive que já vem no Windows: ele precisa estar aberto neste PC, com a sua conta.
+
+1. Em **Cópia na nuvem**, veja a pasta sugerida e quanto a cópia ocuparia. Confira no OneDrive se há espaço.
+2. Clique em **Usar esta pasta…**. Para outra pasta do OneDrive, use **Trocar…**.
+3. Aparece a **chave da cópia na nuvem**. Imprima, ou salve em outro lugar que não seja este PC nem o OneDrive.
+4. Digite o trecho da chave que a tela pede e clique em **Já guardei, continuar**. A cópia começa.
+
+> **Atenção:** as fotos são criptografadas antes de ir para a pasta do OneDrive. Sem a chave e sem este PC, ninguém abre a cópia: nem você, nem a Microsoft. Ela não é a chave de recuperação da senha do SmartPhoto; são duas chaves diferentes.
+
+A primeira cópia pode levar dias: 200 GB a 20 Mbit/s são cerca de 24 horas. Você pode usar o PC normalmente e até desligar: ela continua de onde parou. Depois que cada arquivo sobe, ele fica **somente na nuvem** e não ocupa o disco; enquanto isso, a cópia usa até cerca de 5 GB do disco por vez e sempre deixa 10 GB livres.
+
+![Cópia na nuvem ligada](img/nuvem.png)
+
+Depois da primeira vez, a cópia só roda quando você clicar:
+
+- **Copiar agora** envia só o que é novo ou mudou. Se passarem 14 dias sem cópia, a Biblioteca avisa; você pode mudar o número.
+- **Pausar** para a cópia até você clicar em **Continuar**.
+- **Conferir a cópia** vê se todos os arquivos estão na nuvem, com o tamanho certo, sem baixar as fotos. O que faltar vai de novo na próxima cópia.
+- **Incluir usuários e configurações** leva também as chaves de acesso ao SmartPhoto, criptografadas como as fotos.
+- **Ver a chave…** mostra a chave de novo, no PC, com a sua senha.
+- **Deixar de copiar…** esquece a pasta e a chave neste PC. O que está no OneDrive não é apagado.
+
+A velocidade do envio é a do programa do OneDrive: para limitar, use as configurações dele.
+
+Na pasta `SmartPhoto-nuvem`, os arquivos têm nomes embaralhados. Não mova, não renomeie nem apague nada ali.
+
+Se a cópia não andar:
+
+- **O OneDrive está fechado neste PC:** abra-o pelo menu Iniciar. A cópia continua sozinha.
+- **Nenhum arquivo termina de subir:** veja no ícone da nuvem, ao lado do relógio, se o OneDrive está pausado, sem internet ou sem espaço. Vídeos grandes demoram.
+- **A pasta da cópia não está no lugar:** veja se o OneDrive está com a mesma conta.
+
+### Trazer de volta uma foto apagada, pela nuvem
+
+O que sai da biblioteca de vez fica mais 90 dias na nuvem, assim como a versão anterior de uma foto que mudou.
+
+1. Em **Cópia na nuvem**, na linha **Apagadas**, clique em **Ver…**.
+2. Marque as fotos e clique em **Trazer de volta**. Elas voltam direto para a biblioteca.
+
+### Trazer a biblioteca da nuvem num PC novo
+
+Você precisa da conta do OneDrive e da chave da cópia na nuvem.
+
+1. No PC novo, entre no OneDrive do Windows com a mesma conta e espere a pasta `SmartPhoto-nuvem` aparecer.
+2. Instale o SmartPhoto e crie o seu acesso.
+3. Na tela em que ele pede a pasta da biblioteca, clique em **Trazer da nuvem…**. Ele procura a cópia no OneDrive; se ela não estiver no lugar de costume, escolha a pasta.
+4. Digite a chave, escolha uma pasta vazia e clique em **Trazer as fotos**.
+
+![Trazer a biblioteca da nuvem](img/nuvem-restaurar.png)
+
+O OneDrive traz cada arquivo da nuvem, e o SmartPhoto confere. No fim, a biblioteca abre sozinha, com álbuns, pessoas e tags; as miniaturas são refeitas. Se parar no meio, escolha a mesma pasta para continuar.
+
+- As pastas adotadas ficam ao lado da biblioteca, numa pasta com o mesmo nome e `-adotadas` no fim.
+- Se você copiava usuários e configurações, eles ficam numa pasta com `-dados` no fim, só para consulta: os usuários do PC novo são os que você criar nele.
+- A cópia na nuvem passa a ser do PC novo. Se o antigo ainda funcionar, ele para de copiar.
+
+O botão aparece também quando a biblioteca não abre, por exemplo depois de trocar um disco quebrado.
 
 ### Restaurar o banco
 
@@ -886,16 +948,17 @@ No aviso das tarefas, no topo, passe o mouse e clique em **Tentar de novo**. Se 
 ### Onde fica cada coisa
 
 - **Suas fotos**: na pasta da biblioteca que você escolheu, organizadas pela regra de pastas. Fotos de pastas adotadas ficam onde sempre estiveram.
-- **Fotos esperando na Entrada**: na pasta `Entrada`, dentro da pasta da biblioteca. Elas também vão para a cópia em outro disco.
+- **Fotos esperando na Entrada**: na pasta `Entrada`, dentro da pasta da biblioteca. Elas também vão para as cópias de segurança.
 - **Banco, miniaturas e rostos**: na subpasta oculta `.smartphoto`, dentro da pasta da biblioteca. A lixeira do SmartPhoto também fica lá.
 - **Tags, álbuns, pessoas, animais e correções**: também em arquivos `.xmp` ao lado de cada foto, para outros programas lerem.
 - **Configurações do app**: na pasta `dados`, dentro da pasta do SmartPhoto (junto com os registros de erro, em `dados\logs`).
+- **Chave da cópia na nuvem**, se ela estiver ligada: em `dados\nuvem-….segredo`, cifrado pelo Windows. O arquivo só abre neste PC.
 - **Usuários, senhas e sessões**: em `dados\acesso.db` e `dados\acesso.chave` (as senhas ficam guardadas só como resumo cifrado, nunca em texto).
 - **Originais de fotos editadas**: continuam na mesma pasta, ao lado da cópia `(editada).jpg`. No SmartPhoto aparece só a editada; no Windows Explorer você vê as duas.
 
 ### Como fazer backup
 
-O jeito mais simples é a cópia automática em outro disco (veja Cópias de segurança). Para copiar tudo à mão:
+O jeito mais simples são as cópias automáticas em outro disco e na nuvem (veja Cópias de segurança). Para copiar tudo à mão:
 
 1. Encerre o SmartPhoto (botão direito no ícone da bandeja › **Encerrar**, ou **Parar o serviço** se ele estiver rodando como serviço).
 2. Copie a pasta da biblioteca inteira, **incluindo a subpasta oculta `.smartphoto`**, para um HD externo.
