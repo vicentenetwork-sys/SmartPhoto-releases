@@ -135,7 +135,7 @@ As fotos adotadas aparecem na biblioteca, na busca, em Pessoas e nos álbuns. Ta
 
 ### Acompanhar as tarefas em segundo plano
 
-Depois de importar, o SmartPhoto trabalha sozinho nesta ordem: miniaturas, prévias (HEIC), cidades, rostos, animais, os arquivos `.xmp` e, por último, as fotos parecidas. O aviso no topo mostra a etapa que está rodando e quantas fotos faltam nela, por exemplo "Analisando rostos · 12.350".
+Depois de importar, o SmartPhoto trabalha sozinho nesta ordem: miniaturas, prévias (HEIC), cidades, rostos, animais, os arquivos `.xmp` e, por último, as fotos parecidas (as da Entrada são comparadas logo depois das miniaturas). O aviso no topo mostra a etapa que está rodando e quantas fotos faltam nela, por exemplo "Analisando rostos · 12.350".
 
 - Passe o mouse (ou toque) no aviso para ver todas as etapas e o **Total na fila**.
 - **Pausar** e **Retomar** ficam nesse cartão (só no PC).
@@ -161,7 +161,7 @@ As fotos ficam agrupadas por chegada: as do celular, as de um cartão, as de uma
 1. Selecione as fotos pelo círculo do canto (**Shift + clique** seleciona o intervalo).
 2. Na barra de baixo, clique em **Aprovar** ou em **Excluir**.
 
-Para aprovar de uma vez tudo o que chegou junto, use **Aprovar todas** ao lado do título do grupo. As parecidas que você ainda não resolveu vão junto. No filtro **Vídeos**, o botão aprova só os vídeos.
+Para aprovar de uma vez tudo o que chegou junto, use **Aprovar todas** ao lado do título do grupo. As parecidas que você ainda não resolveu vão junto. Se a comparação ainda não terminou, um aviso pergunta se você quer **Esperar** ou **Aprovar mesmo assim**. No filtro **Vídeos**, o botão aprova só os vídeos.
 
 Depois de aprovar ou excluir, o aviso tem **Desfazer** por alguns segundos. Mais tarde, uma foto excluída ainda pode ser restaurada na **Lixeira** (ela volta para a Entrada); uma aprovada não volta para a Entrada.
 
@@ -188,7 +188,7 @@ Quando a foto faz parte de um grupo de parecidas, as outras aparecem embaixo del
 
 ### Parecidas na Entrada
 
-O filtro **Parecidas** junta as fotos quase iguais, como na tela Duplicadas, e compara também com as que já estão na biblioteca. Nas miniaturas aparece:
+O filtro **Parecidas** junta as fotos quase iguais, como na tela Duplicadas, e compara também com as que já estão na biblioteca. As fotos da Entrada são comparadas primeiro, depois as da biblioteca tiradas nos mesmos dias e, por fim, o resto. Enquanto isso, um quadro mostra a porcentagem pronta e o filtro diz "até agora": ainda podem aparecer mais. Nas miniaturas aparece:
 
 - **Sugerida**: a melhor de um grupo;
 - **Parecida**: há outras parecidas na Entrada;
@@ -533,6 +533,8 @@ A aba **Parecidas** junta fotos quase iguais para você escolher quais ficam:
 - **a mesma imagem** em outro tamanho ou regravada, como a original e a que voltou pelo WhatsApp.
 
 ![Aba Parecidas com os grupos e a foto sugerida](img/parecidas.png)
+
+Enquanto a biblioteca é comparada, um quadro mostra a porcentagem pronta. Depois de atualizar o SmartPhoto isso pode levar algumas horas numa biblioteca grande, e os grupos aparecem aos poucos.
 
 Em cada grupo, uma foto vem marcada como **Sugerida**: a mais nítida ou, se a diferença for pequena, a maior. Uma favorita é sempre a sugerida e nunca sai. Clique numa foto para vê-la grande e depois escolha:
 
